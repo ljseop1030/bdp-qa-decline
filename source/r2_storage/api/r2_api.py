@@ -346,13 +346,14 @@ SUMMARY_TYPES = {
 TREND_COLS = ["month", "segment", "actual", "counterfactual", "band_low",
               "band_high", "gap"]
 
-# q2_group_summary.csv columns (R4), loaded as a text table. Hyphens in the
+# q2_group_summary columns (R4 official Parquet 2026-11-29). Hyphens in the CSV
 # placebo column names become underscores in the table and in the response.
 GROUP_COLS = ["metric", "unit", "n_sites_A", "n_sites_B", "did_12m", "did_12m_perm_p",
               "did_12m_cluster_se_logpt", "did_full", "did_full_perm_p", "perm_type",
               "n_perm", "did_placebo_2020_07", "did_placebo_2021_01",
               "did_placebo_2021_07", "did_placebo_2021_11", "did_placebo_min",
-              "did_placebo_max", "did_beyond_placebo", "trend_gap12_median_A",
+              "did_placebo_max", "did_beyond_placebo", "did_12m_loo_min",
+              "did_12m_loo_max", "trend_gap12_median_A",
               "trend_gap12_median_B", "trend_gap12_A_minus_B",
               "share_sites_beyond_placebo_A", "share_sites_beyond_placebo_B",
               "primary_model", "same_sign_trend_vs_did", "break_signal",
