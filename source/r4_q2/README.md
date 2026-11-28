@@ -23,6 +23,8 @@ python3 q2_trend_model_v2.py \
 - 순열검정: 가능한 조합 수 ≤ `--n-perm`이면 전수 열거(exact), 넘으면 몬테카를로(random). 12 vs 12는 C(24,12)≈270만이라 몬테카를로.
 - 출력 Parquet: version 1.0, data page v1, Snappy, 사전 인코딩 끔 (Impala 2.2.0 호환).
 - 결과(`out/`)는 커밋하지 않는다 (.gitignore).
+- R2 서빙 형식 (11/28 요청): `site_trend_summary.note`는 값이 모두 비어도 STRING 열로 저장한다. `q2_group_summary` 열 이름에는 하이픈을 쓰지 않는다 (예: `did_placebo_2020_07`). `q2_group_summary`도 Parquet으로 함께 낸다.
+- 11/28 최종 실행: R3 `selected24-20261128-02`(카테고리)와 `size-matched24-20261128-01`(규모 맞춤)을 같은 명령으로 실행했다. R2 서빙에는 카테고리 버전만 쓴다.
 
 ## 사양 (팀 합의, 바꾸지 말 것)
 적합 2019-01~2022-11, 기준 2022-12, 평가 ~2024-02 (answered_rate ~2024-01). 건수는 로그 적합 + Duan smearing, 비율은 원값(%p).
