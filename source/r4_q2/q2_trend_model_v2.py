@@ -423,7 +423,7 @@ def group_analysis(df, fit_start, summary, log1p, n_perm, seed, loo):
         for b in PLACEBO_BREAKS:
             dp = Did(df, m, fit_start, madd(b, PLACEBO_WINDOW - 1), b, log1p)
             pls.append(to_unit(m, dp.estimate()[0]))
-            r['did_placebo_%s' % b] = pls[-1]
+            r['did_placebo_%s' % b.replace('-', '_')] = pls[-1]   # R2 11/28: no hyphens in column names
         r['did_placebo_min'], r['did_placebo_max'] = min(pls), max(pls)
         did_beyond = r['did_12m'] < min(pls) or r['did_12m'] > max(pls)
         r['did_beyond_placebo'] = did_beyond
@@ -481,6 +481,8 @@ def input_sha256(path):
 
 
 def save(df, name, out):
+    if 'note' in df.columns:   # R2 11/28: keep note a STRING column even when every value is empty
+        df = df.assign(note=df['note'].astype('string'))
     df.to_csv(os.path.join(out, name + '.csv'), index=False)
     try:
         import pyarrow  # noqa: F401
@@ -533,7 +535,7 @@ def main():
 
     save(model, 'site_trend_model', a.out)
     save(summary, 'site_trend_summary', a.out)
-    group.to_csv(os.path.join(a.out, 'q2_group_summary.csv'), index=False)
+    save(group, 'q2_group_summary', a.out)   # Parquet too, for R2 serving
     bt_agg.to_csv(os.path.join(a.out, 'q2_backtest.csv'), index=False)
     bt.to_csv(os.path.join(a.out, 'q2_backtest_detail.csv'), index=False)
     meta = dict(version=VERSION, input=os.path.basename(a.input),
