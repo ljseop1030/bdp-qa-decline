@@ -462,6 +462,10 @@ def group_analysis(df, fit_start, summary, log1p, n_perm, seed, loo):
             r['A_minus_B_break_strength'] = bs
         rows.append(r)
     out = pd.DataFrame(rows)
+    # R2 serves this as a positional CSV table (create_serving_q2.hql): keep its 29 columns first,
+    # in order, and put the leave-one-out range at the end so it can never shift the other columns.
+    tail = [c for c in ('did_12m_loo_min', 'did_12m_loo_max') if c in out.columns]
+    out = out[[c for c in out.columns if c not in tail] + tail]
     return out.round(4)
 
 
@@ -536,6 +540,9 @@ def main():
     save(model, 'site_trend_model', a.out)
     save(summary, 'site_trend_summary', a.out)
     save(group, 'q2_group_summary', a.out)   # Parquet too, for R2 serving
+    # the CSV is read by Impala 2.2 as a text table: write booleans as lowercase true/false
+    group.astype({c: str for c in group.columns if group[c].dtype == bool}).replace({'True': 'true', 'False': 'false'}) \
+        .to_csv(os.path.join(a.out, 'q2_group_summary.csv'), index=False)
     bt_agg.to_csv(os.path.join(a.out, 'q2_backtest.csv'), index=False)
     bt.to_csv(os.path.join(a.out, 'q2_backtest_detail.csv'), index=False)
     meta = dict(version=VERSION, input=os.path.basename(a.input),

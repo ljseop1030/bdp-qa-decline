@@ -549,7 +549,7 @@
     var notes = [
       'Dashed line: trend fitted on ' + meta.fit_start + ' to ' + meta.fit_end + ', then extended. Grey band: where the actual line would sit if the method erred as it did at the fake break dates.',
       'A gap only counts as a break if it falls outside the placebo range.',
-      'Pilot of 10 sites, exploratory. Not evidence of an LLM effect.'
+      '24 sites (A 12 / B 12). One site is exploratory and not evidence of an LLM effect on its own; see the A vs B DID for the group test.'
     ];
     if (meta.beyond_placebo && meta.post_gap_pct > meta.placebo_max) {
       notes.push('Here the gap is above the placebo range: after Nov 2022 this metric fell less (or rose more) than the pre-LLM trend implied.');
