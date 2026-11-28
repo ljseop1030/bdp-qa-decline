@@ -42,9 +42,11 @@ impala_time() {
   impala-shell -B -q "$1" 2>&1 >/dev/null | sed -n 's/.*Fetched .* in \([0-9.]*\)s.*/\1/p' | tail -1
 }
 # impala_plan <sql>: "partitions=a/b<TAB>size=..."
+# Impala 2.2 prints "partitions=1/403 files=1 size=1.95MB" (files= in between).
 impala_plan() {
-  impala-shell -B -q "EXPLAIN $1" 2>/dev/null | grep -o 'partitions=[0-9/]* size=[0-9.]*[KMGT]*B' | head -1 \
-    | sed 's/ /\t/'
+  impala-shell -B -q "EXPLAIN $1" 2>/dev/null \
+    | grep -o 'partitions=[0-9/]*\( files=[0-9]*\)\{0,1\} size=[0-9.]*[KMGT]*B' | head -1 \
+    | sed 's/ files=[0-9]*//; s/ /\t/'
 }
 
 run_bench() {
