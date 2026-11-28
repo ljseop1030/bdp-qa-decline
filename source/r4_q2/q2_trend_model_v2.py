@@ -462,10 +462,8 @@ def group_analysis(df, fit_start, summary, log1p, n_perm, seed, loo):
             r['A_minus_B_break_strength'] = bs
         rows.append(r)
     out = pd.DataFrame(rows)
-    # R2 serves this as a positional CSV table (create_serving_q2.hql): keep its 29 columns first,
-    # in order, and put the leave-one-out range at the end so it can never shift the other columns.
-    tail = [c for c in ('did_12m_loo_min', 'did_12m_loo_max') if c in out.columns]
-    out = out[[c for c in out.columns if c not in tail] + tail]
+    # Column order is fixed by R2's create_serving_q2.hql (31 columns, Impala 2.2 maps Parquet by
+    # position): did_12m_loo_min/max sit right after did_beyond_placebo. Do not reorder.
     return out.round(4)
 
 
