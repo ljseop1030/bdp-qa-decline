@@ -35,6 +35,7 @@ import json
 import math
 import os
 import random
+import re
 import subprocess
 import sys
 import time
@@ -208,7 +209,7 @@ def to_num(v):
     if v is None:
         return NAN
     v = v.strip()
-    if v == '' or v.upper() in ('NULL', 'NAN', 'NONE', 'NA'):
+    if v.upper() in NULLS:
         return NAN
     try:
         return float(v)
@@ -216,11 +217,38 @@ def to_num(v):
         return NAN
 
 
+SITE_RE = re.compile(r'^[A-Za-z0-9][A-Za-z0-9.-]*$')
+MONTH_RE = re.compile(r'^\d{4}-\d{2}')
+NUM_RE = re.compile(r'^-?(\d+\.?\d*|\.\d+)([eE][-+]?\d+)?$')
+NULLS = ('', 'NULL', '\\N', 'NAN', 'NONE', 'NA')
+
+
+def check_row(f):
+    """Reason a query result row is malformed (e.g. a log line spliced into it), or None."""
+    if not SITE_RE.match(f[0].strip()):
+        return 'site'
+    if not MONTH_RE.match(f[1].strip()):
+        return 'month'
+    if f[2].strip() not in ('A', 'B', '', 'NULL', '\\N'):
+        return 'domain_group'
+    for v in f[3:]:
+        v = v.strip()
+        if v.upper() not in NULLS and not NUM_RE.match(v):
+            return 'metric value'
+    return None
+
+
 def read_rows(opts):
     """Returns (list of dict rows with string values, sha256 of the raw input)."""
     if opts.table:
         cols = ['site', 'month', 'domain_group'] + METRICS
         q = 'SELECT %s FROM %s' % (', '.join(cols), opts.table)
+        if opts.engine != 'impala':
+            # DISTRIBUTE/SORT BY makes Hive run the scan as a MapReduce job instead of a local
+            # fetch task. In a fetch task the Parquet reader runs inside the CLI and parquet-mr
+            # logs warnings on the same stdout as the result rows, sometimes in the middle of
+            # a row. In the job those warnings go to the task logs.
+            q += ' DISTRIBUTE BY site SORT BY site, month'
         env = dict(os.environ)
         env['TERM'] = 'dumb'   # impala-shell's readline prints an escape code under xterm
         if opts.engine == 'impala':
@@ -245,6 +273,9 @@ def read_rows(opts):
             f = line.split('\t')
             if len(f) != len(cols):
                 raise SystemExit('unexpected %s output line: %r' % (cmd[0], line[:200]))
+            bad = check_row(f)
+            if bad:
+                raise SystemExit('unexpected %s output line (%s): %r' % (cmd[0], bad, line[:200]))
             rows.append(dict(zip(cols, f)))
             kept.append(line)
         if noise:
