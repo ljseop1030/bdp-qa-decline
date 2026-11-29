@@ -29,7 +29,9 @@ bash run_q2_vm.sh /data/work/r4_q2/out1 <11/28 기준 CSV 폴더>   # 기준과 
 - DID 순열은 site별 조각을 미리 계산해 합치는 방식이라 빠르다 (24사이트·9,999회, 개발 PC 약 7초).
 - `--no-loo`여도 `q2_group_summary`는 31열을 유지한다 (loo 두 열은 빈칸). v2는 이 경우 열을 빼서 R2 DDL과 어긋났다.
 - 대조 결과 (11/29, 개발 PC에서 Python 3로 실행해 확인): 카테고리·규모 맞춤 입력 모두 11/28 최종 출력과 불일치 0셀 (site_trend_model 142,272셀, site_trend_summary 4,608셀, q2_group_summary 124셀). `--log1p`, `--exclude-site`, 4:4 전수 순열(exact)도 v2와 0셀 차이.
-- 아직 남은 확인: 실제 VM(Python 2.6/2.7)에서 한 번 돌려 위 대조를 반복 (`run_q2_vm.sh`에 기준 폴더를 주면 자동). 코드는 2.6 문법·표준 라이브러리 범위로만 작성했다.
+- 실제 VM 확인 (11/29, 코스 VM, Python 2.6.6, 설치 없음): Hive에서 1,512행·24사이트(A 12/B 12)를 읽어 11/28 최종 출력과 **불일치 0셀**. 서빙 행 수 11,856 / 192 / 4, R2 API smoke 19/19 PASS, 웹 Q2 화면(Live API) 표시까지 확인.
+- 소요 시간 (UTM 에뮬레이션 VM, 4GB): 모델 약 8분(사이트 모델 약 400초 + 순열 지표당 약 23초), 이어지는 Hive Parquet 쓰기가 테이블당 10~20분, 전체 약 1시간. 콘솔의 `kernel:BUG: soft lockup` 메시지는 VM이 느려서 나는 경고이고 작업은 계속된다.
+- VM에서 고친 것: Hive CLI가 로컬 fetch로 Parquet을 읽으면 parquet-mr 경고가 결과와 같은 stdout에 (행 중간에도) 섞인다 → 조회에 `DISTRIBUTE BY site SORT BY site, month`를 붙여 MapReduce로 읽고, 행마다 형식을 검사해 깨진 행이 있으면 계산 전에 멈춘다. Python 2.6에는 짧은 `repr`이 없어 `-43.0`이 `-43`으로 써지던 것(`placebo_values` 문자열)을 2.7+/3과 같게 맞췄다.
 
 ## (참고) v2 실행 — VM 밖, 개발·대조용
 ```bash
