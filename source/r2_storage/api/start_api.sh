@@ -1,5 +1,6 @@
 #!/bin/bash
 # Start the R2 query API on port 8100 (Python 2.6 stdlib, impala-shell).
+export TERM=dumb  # impala-shell: avoid \x1b[?1034h prefix on stdout
 DIR=$(cd "$(dirname "$0")" && pwd)
 LOG=${R2_API_LOG:-/data/work/r2/logs/api.log}
 PIDF=${R2_API_PID:-/data/work/r2/api.pid}
