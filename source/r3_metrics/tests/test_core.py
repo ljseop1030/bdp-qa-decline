@@ -36,6 +36,16 @@ class Contracts(unittest.TestCase):
         check_status(dict(site='s', table='votes', rows=0, years=[], parser_version='v0.3',
                           dump_date='2024-04-02', finished_at='x'), 's', 'votes')
 
+    def test_r1_selected24_exact_parser_contract(self):
+        status = dict(site='s', table='posts', rows=1, years=[2020],
+                      parser_version='v0.4-rc1', dump_date='2024-04-02', finished_at='x')
+        check_status(status, 's', 'posts', 'v0.4-rc1')
+        for expected in ('v0.3', 'v0.4', 'anything'):
+            with self.assertRaises(ValueError):
+                check_status(status, 's', 'posts', expected)
+        with self.assertRaises(ValueError):
+            check_status(dict(status, parser_version='v0.3'), 's', 'posts', 'v0.4-rc1')
+
     def test_paths_are_separate(self):
         check_paths('/project/parquet', '/project/r3/run-001')
         for path in ['/project/parquet', '/project/parquet/r3', '/project', '/project/r3/../parquet']:

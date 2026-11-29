@@ -89,7 +89,7 @@ hdfs dfs -cat /project/statistics/full-001/_R3_SUCCESS.json
 | `--output-base` | HDFS `/project/statistics` |
 | `--work-root` | `r3_metrics/results` |
 | `--log-root` | `r3_metrics/batch_logs` |
-| `--driver-memory` | `768m` |
+| `--driver-memory` | `1024m` |
 
 서빙 등록 SQL의 `r3_serving_uri`에는 이름노드 주소가 포함된 완전한 HDFS URI를 사용합니다.
 같은 R2 metastore의 `hive-site.xml`을 사용해야 합니다. 두 선정안의 결과를 같은 서빙 테이블에 합치지 않습니다. R4에 제공할 실행 경로 하나를 선택하거나, 별도 테이블로 구분합니다. 별도 Spark 설정은 `R3_SPARK_CONF_DIR`로 지정합니다.
@@ -108,7 +108,7 @@ LOCATION은 `/project/parquet/<table>/site=<site>/year=<YYYY>`입니다.
 R2 조회 API나 7열 서빙 결과를 입력으로 읽는 방식이 아닙니다.
 
 `/project/parquet/_status/<site>.<table>.json`에 `site`, `table`, `rows`,
-오름차순·중복 없는 정수 `years`, `finished_at`, `parser_version=v0.3`, `dump_date=2024-04-02`가 필요합니다.
+오름차순·중복 없는 정수 `years`, `finished_at`, `parser_version=v0.4-rc1` (category와 size-matched), `dump_date=2024-04-02`가 필요합니다. 명시적 과거 재현용 legacy130은 기존 v0.3 계약을 유지합니다. 실행 전후 status와 사이트별 Spark 검증 모두 선택한 프로필의 버전을 정확히 대조합니다.
 R3는 LOCATION, 등록 연도, 실제 행 수, 필수값, 사이트 내 ID 중복 및 실행 전후 status 변경을 검사합니다.
 Hive 모드는 연도 폴더의 Parquet 파일명을 제한하지 않습니다. 여러 part 파일도 Hive 테이블로 읽습니다.
 `--input-mode parquet` 직접 읽기는 R1의 연도별 `part-YYYY.parquet` 파일명을 사용합니다.
@@ -162,4 +162,27 @@ bash tests/test_vm.sh --scope category --run-id verify-001 --check-hive --hive-d
 입력 문제를 해결한 뒤 새 실행 ID로 재실행합니다. 기존 결과를 덮어쓰거나 자동 삭제하지 않습니다.
 v0.2 당시 실제 VM의 Python 2.7 테스트 46개, Spark 1.3 합성 시험, Hive 입력 10사이트·630행 계산과
 기준값 대조, Hive·Impala 서빙 조회를 통과했습니다. 상세 결과는 `tests/RESULTS_2026-11-22.md`,
-기존 이력은 `docs/VALIDATION_KO.md`에 있습니다. v0.3 두 24사이트 프로필의 실제 VM 완료 기록은 아직 없습니다. 이번 호스트 검증은 `tests/RESULTS_2026-11-24.md`를 참고하세요.
+기존 이력은 `docs/VALIDATION_KO.md`에 있습니다. 두 24사이트 실행과 최신 R2 입력 재계산 기록, 이번 저장소 반영 범위는 `tests/RESULTS_2026-11-29.md`를 참고하세요. 과거 호스트 검증은 `tests/RESULTS_2026-11-24.md`에 보존합니다.
+
+## 현재 VM 실행 설정과 R2 연결
+
+R1 선정 24사이트 릴리스의 parser_version은 v0.4-rc1입니다. category와 size-matched 모두 해당 버전을 설정에서 읽어 정확히 검사합니다. 과거 v0.3 입력을 자동으로 새 버전으로 간주하지 않습니다.
+
+Spark 1.3의 대규모 votes ID 중복 검사에서 2개 shuffle 파티션은 heap 부족을 일으켰습니다. 검증 실행에 사용한 16개 파티션과 driver 1024m을 기본으로 반영했습니다. 지표 SQL, 선정 사이트, 통계 정의는 변경하지 않았습니다.
+
+```bash
+# 수업 VM / source/r3_metrics. 실행마다 새로운 run-id를 지정합니다.
+sha256sum -c SHA256SUMS.txt
+bash load/run_r3.sh --scope category --run-id category-new-001
+
+# 규모 매칭의 24사이트 전체가 별도 입력/DB에 준비된 경우에만 실행합니다.
+bash load/run_r3.sh --scope size-matched \
+  --input-root /project/parquet_size_matched_20261128 \
+  --hive-database qa_decline_size24 --run-id matched-new-001
+```
+
+위 규모 매칭 입력 경로와 DB는 이전 검증 VM의 값입니다. 다른 VM에서는 실제 등록된 24사이트 입력 경로와 DB를 지정합니다. R2의 카테고리 24사이트만으로 규모 매칭 전체 실행이 가능하다고 가정하지 않습니다.
+
+이 브랜치는 feature/r2-serving-api의 최신 R2 서빙/적재 변경을 포함합니다. 게시 시에는 R2 README의 `load/publish_serving.sh` 절차를 사용해 고정 서빙 경로를 유지합니다. R3의 `sql/register_serving.hql`은 테이블 LOCATION을 직접 변경하는 대안이므로 두 방식을 혼용하지 않습니다.
+
+이번 커밋의 반영 범위는 R2 변경과 R3 VM 실행 호환성입니다. 호스트에서 별도로 계산한 bootstrap·쌍 검정·DIY/도메인 보완 분석은 아직 이 저장소의 실행 파이프라인에 통합하지 않았습니다.

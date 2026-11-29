@@ -46,7 +46,7 @@ class Completion(unittest.TestCase):
                     run_id='run-001', output_base='/project/statistics', work_root=os.path.join(self.temp, 'work'), log_root=os.path.join(self.temp, 'logs'))
         statuses = dict((s, {}) for s in self.sites)
         runner.preflight = lambda args, sites: (statuses, {'snapshot': 'before'}, 'simulated')
-        runner.status_snapshot = lambda source, sites, input_mode='parquet': (statuses, {'snapshot': 'before'})
+        runner.status_snapshot = lambda source, sites, input_mode='parquet', parser_version='v0.3': (statuses, {'snapshot': 'before'})
         def capture(args):
             self.commands.append(args)
             return ''
@@ -191,7 +191,7 @@ class Completion(unittest.TestCase):
 
     def test_changed_r1_snapshot_prevents_completion(self):
         self.args.site = ['civicrm.stackexchange.com']
-        runner.status_snapshot = lambda source, sites, input_mode='parquet': ({}, {'snapshot': 'changed'})
+        runner.status_snapshot = lambda source, sites, input_mode='parquet', parser_version='v0.3': ({}, {'snapshot': 'changed'})
         with self.assertRaises(ValueError):
             runner.run(self.args)
         self.assertFalse(os.path.exists(os.path.join(self.args.local_output, 'validated.json')))

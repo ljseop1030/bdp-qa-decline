@@ -231,7 +231,7 @@ def main():
     parser.add_argument('--input-root', default='/project/parquet')
     parser.add_argument('--output-base', default='/project/statistics')
     parser.add_argument('--work-root', default=os.path.join(os.path.dirname(ROOT), 'results', 'vm-tests'))
-    parser.add_argument('--driver-memory', default='768m', help='Driver memory for actual R3 runs')
+    parser.add_argument('--driver-memory', default='1024m', help='Driver memory for actual R3 runs')
     parser.add_argument('--check-hive', action='store_true', help='Also verify one site through R2 Hive')
     parser.add_argument('--hive-database', default='qa_decline')
     args = parser.parse_args()

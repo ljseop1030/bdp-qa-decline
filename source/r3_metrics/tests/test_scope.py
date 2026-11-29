@@ -17,6 +17,11 @@ class ApprovedScope(unittest.TestCase):
             self.assertEqual(read_json(os.path.join(ROOT, name)),
                              read_json(os.path.join(ROOT, 'scopes', 'category', name)))
 
+    def test_parser_contract_for_current_and_historical_scopes(self):
+        for name in ('category', 'size-matched'):
+            self.assertEqual(load_config(name)['r1_parser_version'], 'v0.4-rc1')
+        self.assertEqual(load_config('legacy130')['r1_parser_version'], 'v0.3')
+
     def test_scope_membership_and_adjusted_labels(self):
         sites = load_scope()
         self.assertEqual(len(sites), 24)
