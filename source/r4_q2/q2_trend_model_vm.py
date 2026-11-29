@@ -875,7 +875,10 @@ def fmt(v):
             return ''
         if sys.version_info[:2] >= (2, 7):
             return repr(v)
-        return ('%.17g' % v) if float('%.15g' % v) != v else ('%.15g' % v)
+        s = ('%.17g' % v) if float('%.15g' % v) != v else ('%.15g' % v)
+        if not [c for c in s if c in '.en']:   # like repr on 2.7+: -43.0, not -43
+            s += '.0'
+        return s
     return str(v)
 
 
