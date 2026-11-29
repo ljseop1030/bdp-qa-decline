@@ -229,20 +229,28 @@ def read_rows(opts):
             cmd = ['hive', '-S', '-e', q]
         p = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, env=env)
         out, err = p.communicate()
-        h = hashlib.sha256(out).hexdigest()   # bytes on both Python 2 and 3
         if not isinstance(out, str):   # Python 3
             out = out.decode('utf-8')
             err = err.decode('utf-8', 'replace')
         if p.returncode != 0:
             raise SystemExit('%s failed (%d): %s' % (cmd[0], p.returncode, err[-500:]))
-        rows = []
+        rows, kept, noise = [], [], 0
         for line in out.splitlines():
-            if not line.strip() or line.startswith(('WARN', 'SLF4J', 'log4j')):
+            if '\t' not in line:
+                # Not a result row: blank lines and log lines that Hive / parquet-mr print on
+                # stdout (e.g. "Nov 29, 2026 7:55:56 AM WARNING: parquet.hadoop...").
+                if line.strip():
+                    noise += 1
                 continue
             f = line.split('\t')
             if len(f) != len(cols):
                 raise SystemExit('unexpected %s output line: %r' % (cmd[0], line[:200]))
             rows.append(dict(zip(cols, f)))
+            kept.append(line)
+        if noise:
+            sys.stdout.write('%s: skipped %d non-data line(s) (log messages)\n' % (cmd[0], noise))
+        # hash only the result rows, so the log lines (with timestamps) do not change it
+        h = hashlib.sha256('\n'.join(kept).encode('utf-8')).hexdigest()
         return rows, h
     path = opts.input
     raw = open(path, 'rb').read()
