@@ -89,14 +89,21 @@ class QueryError(Exception):
 
 
 # ---------------------------------------------------------------- Impala
+_ANSI_RE = re.compile(r"\x1b\[[0-9;?]*[A-Za-z]")
+
+
 def run_query(sql):
     """Run one SQL statement through impala-shell; return list of row lists.
     The string NULL becomes None."""
     cmd = [CONF["impala_shell"], "-i", CONF["impalad"], "-B",
            "--output_delimiter=\t", "-q", sql]
     try:
+        # TERM=dumb: readline in impala-shell otherwise prints "\x1b[?1034h"
+        # before the first output line when started from a desktop terminal.
+        env = dict(os.environ)
+        env["TERM"] = "dumb"
         proc = subprocess.Popen(cmd, stdout=subprocess.PIPE,
-                                stderr=subprocess.PIPE)
+                                stderr=subprocess.PIPE, env=env)
     except OSError:
         raise QueryError("impala-shell not found")
     timer = threading.Timer(CONF["query_timeout"], _kill, [proc])
@@ -111,6 +118,7 @@ def run_query(sql):
     if proc.returncode != 0:
         msg = err.strip().splitlines()
         raise QueryError(msg[-1] if msg else "impala-shell exit %d" % proc.returncode)
+    out = _ANSI_RE.sub("", out)
     rows = []
     for line in out.splitlines():
         if not line.strip():
