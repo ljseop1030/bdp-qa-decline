@@ -6,14 +6,15 @@
 |---|---|
 | `sql/create_tables.hql` | 원천 테이블 `qa_decline.{posts,users,votes}` (site→year 파티션, EXTERNAL, LOCATION `/project/parquet/<table>`) |
 | `sql/create_serving_test.hql` | 서빙 테이블 `qa_decline.site_metrics_monthly` (LOCATION `/project/serving/site_metrics_monthly`) |
-| `sql/create_serving_q2.hql` | 서빙 테이블 `site_trend_model`·`site_trend_summary`·`q2_group_summary`(모두 Parquet) 및 CSV 입력용 staging 테이블 — R4 Q2 v2 열 순서 |
+| `sql/create_serving_q2.hql` | 서빙 테이블 `site_trend_model`·`site_trend_summary`(Parquet), `q2_group_summary`(CSV) — R4 Q2 v2 열 순서 |
 | `sql/load_serving_test_from_csv.hql` | (테스트 데이터 전용) TSV → 텍스트 테이블 → Hive가 Parquet v1로 다시 쓰기. R3 노션 첨부본이 Parquet v2라 Impala 2.2가 거부해서 사용 |
 | `load/register_partitions.py` | R1 status 기반 파티션 등록 (MSCK REPAIR 대체), SKIP/REPLACE, Impala REFRESH, 행 수 검증 |
 | `load/publish_serving.sh` | R3 결과(`_R3_SUCCESS.json` full_scope 확인) / R4 결과를 고정 서빙 경로로 교체 게시 (이전 파일은 `_prev`로 이동) + REFRESH |
 | `load/check_site.sh` | 사이트 단위 무결성 스냅샷 (행 수, 고유 id, 중복 id, 합계, 파티션 수) |
 | `api/r2_api.py` | 조회 API (포트 8100): `/api/meta`, `/api/sites`, `/api/metrics`, `/api/trend`, `/api/group_summary` |
 | `api/start_api.sh`, `api/stop_api.sh` | API 기동/중지 (nohup, 로그 `/data/work/r2/logs/api.log`) |
-| `tests/api_smoke.sh` | 기존 월 지표 API 엔드포인트·오류 코드·CORS 점검 |
+| `tests/api_smoke.sh` | API 엔드포인트·오류 코드·CORS 점검 (Q2 테이블이 있으면 `/api/trend`도) |
+| `tests/partition_bench.sh` | 파티션 효과 측정: 고정 쿼리 3개 × 파티션/비파티션 × Impala(+Hive), 파일 수·크기 |
 
 ## 순서
 ```bash
@@ -42,9 +43,11 @@ bash load/publish_serving.sh q2 <R4 Q2 결과 폴더>     # 입력: 로컬 폴�
 #    맨 뒤에 --dry-run 을 붙이면 할 일만 출력
 
 # 4) API (포트 8100)
-api/start_api.sh && tests/api_smoke.sh http://localhost:8100 <site>
+api/start_api.sh && tests/api_smoke.sh http://localhost:8100 <site>   # Q2가 게시돼 있으면 /api/trend 도 점검
 #    웹: http://localhost:8000/?api=http://localhost:8100   중지: api/stop_api.sh
 
+# 5) (선택) 파티션 효과 측정 — 결과 예시는 tests/RESULTS_2026-11-28_selected24.md
+bash tests/partition_bench.sh setup && bash tests/partition_bench.sh run <site> 3 && bash tests/partition_bench.sh files
 ```
 
 ## 등록 규칙 (11/21 결정)
