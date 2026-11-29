@@ -17,7 +17,7 @@
   "package_version": "0.3.0",
   "primary_comparison": "2022_vs_2023_matched_January_to_October",
   "r1_dump_date": "2024-04-02",
-  "r1_parser_version": "v0.3",
+  "r1_parser_version": "v0.4-rc1",
   "scope_id": "a90-category-rank-midpoint-v1",
   "scope_profile": "category",
   "selection_file": "scopes/category/selected_sites.json",

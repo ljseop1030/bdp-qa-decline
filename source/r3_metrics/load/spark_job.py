@@ -29,7 +29,9 @@ def empty_frame(sc, sql, schema):
 
 
 def configure_sql(sql):
-    sql.setConf('spark.sql.shuffle.partitions', '2')
+    # Spark 1.3 hash aggregates retain one entry per ID during duplicate checks.
+    # Two reducers exhaust the 768 MiB heap on multi-million-row Votes inputs.
+    sql.setConf('spark.sql.shuffle.partitions', '16')
     sql.setConf('spark.sql.parquet.compression.codec', 'snappy')
 
 
@@ -159,7 +161,7 @@ def run_site(sc, sql, task):
     site, group = task['site'], task['group']
     quality, frames = {}, []
     for table in TABLES:
-        status = check_status(task['statuses'][table], site, table)
+        status = check_status(task['statuses'][table], site, table, task.get('r1_parser_version', 'v0.3'))
         base_schema = schemas()[table]
         full_schema = StructType(base_schema.fields + [StructField('site', StringType(), True), StructField('year', IntegerType(), True)])
         if task.get('input_mode', 'parquet') == 'hive':

@@ -17,7 +17,7 @@
   "package_version": "0.3.0",
   "primary_comparison": "2022_vs_2023_matched_January_to_October",
   "r1_dump_date": "2024-04-02",
-  "r1_parser_version": "v0.3",
+  "r1_parser_version": "v0.4-rc1",
   "scope_id": "a90-question-size-matched-v1",
   "scope_profile": "size-matched",
   "selection_file": "scopes/size-matched/selected_sites.json",

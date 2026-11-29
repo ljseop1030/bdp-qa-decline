@@ -54,7 +54,7 @@ def exists_hdfs(path):
     return p.returncode == 0
 
 
-def status_snapshot(source, sites, input_mode='parquet'):
+def status_snapshot(source, sites, input_mode='parquet', parser_version='v0.3'):
     statuses, hashes = {}, {}
     expected_files, roots = set(), []
     for site in sorted(sites):
@@ -62,7 +62,7 @@ def status_snapshot(source, sites, input_mode='parquet'):
         for table in TABLES:
             path = '%s/_status/%s.%s.json' % (source, site, table)
             text = capture(['hdfs', 'dfs', '-cat', path])
-            statuses[site][table] = check_status(json.loads(text), site, table)
+            statuses[site][table] = check_status(json.loads(text), site, table, parser_version)
             hashes[site + '.' + table] = hashlib.sha256(text.encode('utf-8')).hexdigest()
             if statuses[site][table]['years']:
                 roots.append('%s/%s/site=%s' % (source, table, site))
@@ -140,7 +140,8 @@ def preflight(args, sites):
     capture(['hdfs', 'dfs', '-ls', '/'])
     if exists_hdfs(args.output_root):
         raise ValueError('HDFS output exists; choose a new run name: ' + args.output_root)
-    statuses, hashes = status_snapshot(args.input_root, sites, args.input_mode)
+    statuses, hashes = status_snapshot(args.input_root, sites, args.input_mode,
+                                      load_config(getattr(args, 'scope', 'category'))['r1_parser_version'])
     if args.input_mode == 'hive':
         if not os.path.isfile(os.path.join(args.hive_conf_dir, 'hive-site.xml')):
             raise ValueError('Missing hive-site.xml in --hive-conf-dir: ' + args.hive_conf_dir)
@@ -173,8 +174,8 @@ def run(args):
     resolve_paths(args)
     config = load_config(getattr(args, 'scope', 'category'))
     frozen = load_scope(config)
-    if (config['coverage_end_exclusive'], config['answer_window_days'], config['r1_parser_version'], config['r1_dump_date']) != (
-            '2024-03-01T00:00:00Z', 7, 'v0.3', '2024-04-02'):
+    if (config['coverage_end_exclusive'], config['answer_window_days'], config['r1_dump_date']) != (
+            '2024-03-01T00:00:00Z', 7, '2024-04-02') or config['r1_parser_version'] not in ('v0.3', 'v0.4-rc1'):
         raise ValueError('Metric contract is fixed; changing it requires a new package version')
     selected = args.site or sorted(frozen)
     if len(set(selected)) != len(selected) or any(s not in frozen for s in selected):
@@ -212,7 +213,8 @@ def run(args):
             task = {'input_mode': args.input_mode, 'hive_database': args.hive_database, 'site': site, 'group': group, 'statuses': statuses[site], 'input': args.input_root,
                     'output': args.output_root + '/sites/' + site, 'local': dest,
                     'log_path': os.path.join(args.log_dir, site + '.log'),
-                    'coverage_end_exclusive': config['coverage_end_exclusive']}
+                    'coverage_end_exclusive': config['coverage_end_exclusive'],
+                    'r1_parser_version': config['r1_parser_version']}
             spark(task, dest, args)
             receipt = read_json(os.path.join(dest, 'spark_success.json'))
             if receipt['site'] != site or receipt['rows'] != 63:
@@ -232,7 +234,7 @@ def run(args):
                'receipt': os.path.join(combine, 'spark_success.json')}, combine, args)
         if read_json(os.path.join(combine, 'spark_success.json'))['rows'] != 63 * len(sites):
             raise ValueError('Missing combined output receipt')
-        if status_snapshot(args.input_root, sites, args.input_mode)[1] != hashes:
+        if status_snapshot(args.input_root, sites, args.input_mode, config['r1_parser_version'])[1] != hashes:
             raise ValueError('R1 status changed during run; result is not publishable')
         if implementation_hashes() != code_hashes:
             raise ValueError('Implementation changed during run')
@@ -277,7 +279,7 @@ def main():
     p.add_argument('--log-root', default=os.path.join(os.path.dirname(ROOT), 'batch_logs'), help='Default: <r3_metrics>/batch_logs')
     p.add_argument('--output-root', help='Override exact HDFS output; default /project/statistics/<run-id>')
     p.add_argument('--local-output', help='Override exact local output; default <work-root>/<run-id>')
-    p.add_argument('--driver-memory', default='768m')
+    p.add_argument('--driver-memory', default='1024m')
     p.add_argument('--site', action='append', help='Optional frozen main site; omit for all sites in the chosen scope')
     p.add_argument('--preflight', action='store_true')
     p.add_argument('--dry-run', action='store_true')

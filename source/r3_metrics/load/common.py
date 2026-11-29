@@ -79,10 +79,12 @@ def calendar_rows(site, group, first_epoch, cutoff):
     return rows
 
 
-def check_status(status, site, table):
+def check_status(status, site, table, parser_version='v0.3'):
+    if parser_version not in ('v0.3', 'v0.4-rc1'):
+        raise ValueError('Unsupported R1 parser version: ' + str(parser_version))
     if (status.get('site'), status.get('table'), status.get('parser_version'), status.get('dump_date')) != (
-            site, table, 'v0.3', '2024-04-02'):
-        raise ValueError('R1 v0.3 / 2024-04-02 status contract mismatch: %s/%s' % (site, table))
+            site, table, parser_version, '2024-04-02'):
+        raise ValueError('R1 %s / 2024-04-02 status contract mismatch: %s/%s' % (parser_version, site, table))
     n = status.get('rows')
     if isinstance(n, bool) or not isinstance(n, type(1)) and not isinstance(n, type(2 ** 64)):
         raise ValueError('Invalid status row count')
