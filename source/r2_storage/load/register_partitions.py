@@ -12,6 +12,8 @@ Decisions per unit (site, table), using the R2 ledger:
   SKIP     same finished_at/rows/years        -> nothing (no append, no dup)
   REPLACE  finished_at (or rows/years) changed -> drop stale years, add, REFRESH
   FAIL     validation failed                  -> not registered (rolled back)
+           also when Hive ALTER or Impala REFRESH/COUNT still fails after
+           retries: that unit's site partitions are dropped, ledger FAILED
 Sites without a status file (e.g. the 10 sites loaded in Phase 1) are never
 touched.  Hive does the ALTER TABLE, then Impala REFRESH (decision 11/21).
 
@@ -55,9 +57,22 @@ def run(cmd, check=True):
 
 
 def impala(opts, sql):
-    _, out, _ = run(["impala-shell", "-i", opts.impalad, "-B",
-                     "--output_delimiter=\t", "-q", sql])
-    return [line.split("\t") for line in out.splitlines() if line.strip()]
+    """Run one Impala statement; retry transient failures (a loaded 1-2 core VM
+    sometimes makes impala-shell exit 1).  Raises RuntimeError after the last try."""
+    attempts = max(1, opts.impala_retries + 1)
+    for i in range(attempts):
+        try:
+            _, out, _ = run(["impala-shell", "-i", opts.impalad, "-B",
+                             "--output_delimiter=\t", "-q", sql])
+            return [line.split("\t") for line in out.splitlines() if line.strip()]
+        except RuntimeError:
+            e = sys.exc_info()[1]
+            if i + 1 >= attempts:
+                raise
+            wait = opts.impala_retry_wait * (i + 1)
+            log("impala failed (try %d/%d), retry in %ds: %s"
+                % (i + 1, attempts, wait, str(e).splitlines()[0][:200]))
+            time.sleep(wait)
 
 
 def hive_file(opts, statements):
@@ -203,6 +218,10 @@ def main():
     p.add_option("--site", action="append", dest="sites",
                  help="limit to this site (repeatable)")
     p.add_option("--dry-run", action="store_true", default=False)
+    p.add_option("--impala-retries", type="int", default=2,
+                 help="extra tries for a failed impala-shell call (default 2)")
+    p.add_option("--impala-retry-wait", type="int", default=10,
+                 help="seconds before retry n is n * this (default 20)")
     opts, _ = p.parse_args()
 
     lockdir = os.path.dirname(opts.lock)
@@ -260,24 +279,53 @@ def main():
             for s in stmts:
                 log("DRY " + s)
         else:
-            if stmts:
-                hive_file(opts, stmts)
-            for t in touched:
-                log("impala: REFRESH %s.%s" % (opts.db, t))
-                impala(opts, "REFRESH %s.%s" % (opts.db, t))
-            # verify row counts through Impala
             rollback = []
-            for t in touched:
+            hive_error = None
+            if stmts:
+                try:
+                    hive_file(opts, stmts)
+                except RuntimeError:
+                    hive_error = str(sys.exc_info()[1]).splitlines()[0][:200]
+                    log("hive ALTER failed: %s" % hive_error)
+            if hive_error is not None:
+                # ALTERs may be half applied: fail and roll back every planned unit
+                for st, action in plan:
+                    key = "%s|%s" % (st["_site"], st["_table"])
+                    rollback.append((st["_table"], st))
+                    ledger["units"][key] = {"state": "FAILED", "finished_at": st["finished_at"],
+                                            "rows": st["rows"], "years": sorted(st["years"]),
+                                            "error": "hive: " + hive_error}
+                    results.append((key, "FAIL", "hive ALTER failed (rolled back): %s"
+                                    % hive_error))
+            # REFRESH + verify row counts through Impala.  An Impala error (after
+            # retries) fails only that table's units: they are rolled back and
+            # recorded as FAILED instead of leaving unverified partitions behind.
+            for t in (touched if hive_error is None else []):
                 units = [st for st, _ in plan if st["_table"] == t]
                 in_list = ", ".join(["'%s'" % st["_site"] for st in units])
-                counts = dict((r[0], int(r[1])) for r in impala(
-                    opts, "SELECT site, COUNT(*) FROM %s.%s WHERE site IN (%s) GROUP BY site"
-                    % (opts.db, t, in_list)))
+                try:
+                    log("impala: REFRESH %s.%s" % (opts.db, t))
+                    impala(opts, "REFRESH %s.%s" % (opts.db, t))
+                    counts = dict((r[0], int(r[1])) for r in impala(
+                        opts, "SELECT site, COUNT(*) FROM %s.%s WHERE site IN (%s) GROUP BY site"
+                        % (opts.db, t, in_list)))
+                    query_error = None
+                except (RuntimeError, ValueError, IndexError):
+                    counts = {}
+                    query_error = str(sys.exc_info()[1]).splitlines()[0][:200]
+                    log("impala verification failed for %s: %s" % (t, query_error))
                 for st in units:
                     key = "%s|%s" % (st["_site"], t)
                     action = [a for u, a in plan if u is st][0]
                     got = counts.get(st["_site"], 0)
-                    if got == st["rows"]:
+                    if query_error is not None:
+                        rollback.append((t, st))
+                        ledger["units"][key] = {"state": "FAILED", "finished_at": st["finished_at"],
+                                                "rows": st["rows"], "years": sorted(st["years"]),
+                                                "error": query_error}
+                        results.append((key, "FAIL", "impala verification query failed "
+                                        "(rolled back): %s" % query_error))
+                    elif got == st["rows"]:
                         ledger["units"][key] = {
                             "state": "REGISTERED", "finished_at": st["finished_at"],
                             "rows": st["rows"], "years": sorted(st["years"]),
@@ -292,10 +340,17 @@ def main():
                         results.append((key, "FAIL", "impala rows %d != status %d (rolled back)"
                                         % (got, st["rows"])))
             if rollback:
-                hive_file(opts, ["ALTER TABLE %s DROP IF EXISTS PARTITION (site='%s')"
-                                 % (t, st["_site"]) for t, st in rollback])
+                try:
+                    hive_file(opts, ["ALTER TABLE %s DROP IF EXISTS PARTITION (site='%s')"
+                                     % (t, st["_site"]) for t, st in rollback])
+                except RuntimeError:
+                    log("ROLLBACK FAILED, drop these partitions by hand: %s"
+                        % str(sys.exc_info()[1]).splitlines()[0][:200])
                 for t in sorted(set([t for t, _ in rollback])):
-                    impala(opts, "REFRESH %s.%s" % (opts.db, t))
+                    try:
+                        impala(opts, "REFRESH %s.%s" % (opts.db, t))
+                    except RuntimeError:
+                        log("REFRESH %s.%s failed after rollback; run it by hand" % (opts.db, t))
             save_ledger(opts.ledger, ledger)
 
     log("---- summary (%.1fs) ----" % (time.time() - t0))
