@@ -99,7 +99,34 @@ impala-shell -q 'SELECT COUNT(*), COUNT(DISTINCT site) FROM qa_decline.site_metr
 
 `<input-root>/_status/<site>.<table>.json`의 사이트·테이블·버전·dump_date·행 수·등록 연도를 검증합니다. Hive 입력은 연도 폴더 내 여러 Parquet part 파일을 허용합니다. `--input-mode parquet` 직접 읽기는 R1의 `part-YYYY.parquet` 이름 계약을 사용합니다.
 
-출력 7열 순서는 `site STRING, month STRING, domain_group STRING, questions_count BIGINT, new_users_count BIGINT, answered_rate DOUBLE, downvote_ratio DOUBLE`입니다. 키는 `(site, month)`, 월은 `YYYY-MM`, 비율은 0~1이며 NULL과 0을 구분합니다. 답변창은 7일입니다. 건수·투표는 2024-02, 답변률은 2024-01까지 유효하고 이후 값은 NULL입니다. 정의는 [METHODS_KO.md](docs/METHODS_KO.md)를 참고하세요.
+출력 7열 순서는 `site STRING, month STRING, domain_group STRING, questions_count BIGINT, new_users_count BIGINT, answered_rate DOUBLE, downvote_ratio DOUBLE`입니다. 키는 `(site, month)`, 월은 `YYYY-MM`입니다.
+
+### 지표 정의·경계 조건 표
+
+아래 정의는 [집계 SQL](sql/metrics.sql), [월별 관측 플래그 구현](load/common.py), [Spark 입력·달력 생성](load/spark_job.py), 실행한 프로필의 `load/scopes/<선정안>/config.json`에 근거합니다. 집계 단위는 **사이트 × UTC 달력 월**이며, 입력의 `year`·`month`로 월을 구분합니다. 월 구간은 월초 00:00:00 이상, 다음 달 월초 00:00:00 미만입니다. 비율 출력은 백분율이 아닌 **0~1**입니다.
+
+| 지표 / 출력 열 | 정의·분자 / 분모 | 월 귀속·대상 | 0·NULL 및 유효 조건 |
+|---|---|---|---|
+| 월별 질문 수 / `questions_count` | `posts` 중 `post_type_id=1`인 질문 행 수. 분모 없음 | 질문 생성 월. 답변 등 다른 게시물 유형 제외 | `complete_month=true`일 때 질문이 없으면 `0`, 불완전 월은 `NULL` |
+| 월별 신규 계정 수 / `new_users_count` | `users` 중 `id <> -1`인 계정 행 수. 분모 없음 | 계정 생성 월. Community 계정(`id=-1`) 제외. 사이트 간 동일인 중복 제거 없음 | `complete_month=true`일 때 대상 계정이 없으면 `0`, 불완전 월은 `NULL` |
+| 7일 내 답변률 / `answered_rate` | 7일 이내 유효 답변을 하나 이상 받은 질문 수 / 해당 월 전체 질문 수 | **질문 생성 월** 기준. 같은 사이트의 질문 `id`와 답변(`post_type_id=2`)의 `parent_id`를 연결 | `answer_mature=true`이고 질문 수가 양수일 때 계산. 답변받은 질문이 없으면 `0`; 질문 수가 `0`이거나 관측창 미성숙이면 `NULL` |
+| 다운보트 비율 / `downvote_ratio` | 다운보트 수(`vote_type_id=3`) / (업보트 수(`2`) + 다운보트 수(`3`)) | **투표 생성 월** 기준. 다른 투표 유형 제외. 질문·답변별 구분이나 질문 생성 월별 코호트 제한 없이 votes를 집계 | `complete_month=true`이고 업·다운보트 합이 양수일 때 계산. 다운보트만 없으면 `0`; 업·다운보트 합이 `0`이거나 불완전 월이면 `NULL` |
+
+| 경계 조건 | 현재 구현의 판정 |
+|---|---|
+| 정확히 7일인 답변 | 질문 생성 후 지연이 **0초 이상 604,800초 이하**이면 포함. 604,801초부터 제외. 여러 답변은 가장 이른 비음수 지연을 사용하며 질문당 분자는 최대 1 |
+| 음수 지연·연도 경계 | 질문보다 먼저 생성된 답변은 답변률에서 제외하고 품질 기록에 집계. 답변이 다음 달·다음 해에 생성돼도 7일 조건을 만족하면 원래 질문 월에 포함. 사이트가 다른 동일 ID는 연결하지 않음 |
+| Community 제외 범위 | `users.id=-1`만 신규 계정 수에서 제외. 질문·답변·투표에는 작성자에 따른 Community 제외 필터가 없음 |
+| 시작 월 | 사이트의 전체 `posts`에서 가장 이른 생성 시각을 찾고, **그 다음 달 1일**부터 완전 월 후보로 인정. 첫 게시물이 월초에 있어도 그 발생 월은 제외. 최초 게시물이 없으면 모든 월의 네 지표가 `NULL` |
+| 완전 월 / `complete_month` | 월 시작이 위 시작 기준 이상이고, 다음 달 월초가 `coverage_end_exclusive` 이하일 때 참. 관측 가능한 월에서 집계 행이 없으면 건수는 `0`으로 채움. 입력 누락·검증 실패를 `0`으로 대체하는 의미는 아님 |
+| 답변창 성숙 / `answer_mature` | 월 시작이 위 시작 기준 이상이고, **다음 달 월초 + 7일 ≤ coverage_end_exclusive**일 때 참. 개별 질문별로 관측 가능한 일부만 계산하지 않고 월 전체를 판정 |
+| 현재 종료 경계 | `coverage_end_exclusive=2024-03-01T00:00:00Z`. 시작 조건을 만족하는 사이트에서 건수·다운보트 비율은 2024-02까지, 답변률은 2024-01까지 계산 가능. 2024-02 답변률과 2024-03 네 지표는 `NULL` |
+| 종료 경계의 근거 | 위 날짜는 보수적인 분석 가정(`coverage_status=conservative_analysis_assumption_not_certified_source_cutoff`)이며 원천 데이터의 실제 수집 종료를 인증한 날짜가 아님. 덤프 날짜 `2024-04-02`와 구분 |
+| 행 보존·결측 | 2019-01~2024-03의 사이트당 63행을 보존. `0`은 유효한 관측 결과이고 `NULL`은 미관측·미성숙 또는 분모 0으로 계산 불가인 값. CSV에서 `NULL`은 빈 칸이며 결측을 임의로 0으로 바꾸지 않음 |
+
+예를 들어 성숙한 월에 질문이 10개이고 그중 3개가 7일 이내 답변을 받았다면 `answered_rate=0.3`입니다. 완전 월에 업보트 8개·다운보트 2개이면 `downvote_ratio=0.2`이며, 기타 투표 유형은 분모에 들어가지 않습니다. 분석 기간 비교·검정 방법은 [METHODS_KO.md](docs/METHODS_KO.md)를 참고하세요.
+
+### 실행 옵션
 
 | 옵션 | 기본값 |
 |---|---|
