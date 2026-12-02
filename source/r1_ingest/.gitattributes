@@ -1,0 +1,7 @@
+# Authored documentation and helpers keep LF on Windows checkout.
+* text eol=lf
+# Preserve the exact bytes of the executed source and release snapshot.
+clean_vm_v1/R1_XML_BATCH_v1/** -text -whitespace
+clean_vm_v1/R1_FULL24_REPRO_v1/** -text -whitespace
+# Evidence is copied from retained artifacts without reformatting.
+evidence/** -text -whitespace

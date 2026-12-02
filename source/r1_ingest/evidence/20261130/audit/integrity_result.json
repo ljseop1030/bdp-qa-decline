@@ -1,0 +1,15 @@
+{
+  "archive_bytes": 107600237,
+  "archive_members": 1324,
+  "archive_path": "/workspace/scratch/4302c720aa80/upload/delivery.tar.gz",
+  "archive_sha256": "ee5c1605fc5c6a0a953a3fcd17e80cbd05bd90bb85f4e4ae32792d43f2e7f43c",
+  "checksum_entries_verified": 1323,
+  "checksum_manifest_is_unlisted_by_design": true,
+  "duplicate_members": 0,
+  "extracted_root": "/workspace/scratch/4302c720aa80/final_work/extracted/delivery",
+  "hash_mismatches": 0,
+  "result": "PASS",
+  "scope": "ARCHIVE_BINARY_INTEGRITY_AND_SAFE_EXTRACTION_NO_PARQUET_ROW_LOADING",
+  "uncompressed_bytes": 174012621,
+  "unsafe_members": 0
+}

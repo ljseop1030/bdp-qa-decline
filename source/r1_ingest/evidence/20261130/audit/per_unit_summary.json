@@ -1,0 +1,6869 @@
+{
+  "scope": "READ_ONLY_ARCHIVE_INTEGRITY_AND_SAVED_VM_EVIDENCE_AUDIT_NO_PARQUET_ROW_LOADING",
+  "units": [
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/civicrm.stackexchange.com.posts.projection.json",
+        "provenance": "evidence/provenance/civicrm.stackexchange.com.posts.json",
+        "status": "parquet/_status/civicrm.stackexchange.com.posts.json",
+        "writer": "evidence/receipts/civicrm.stackexchange.com.posts.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:35:54Z",
+      "first_creation_utc": "2015-03-24T15:34:10Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T19:25:29Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": 15923,
+      "observed_months": 109,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 433907,
+      "parts": 10,
+      "post_type_counts_grouped": {
+        "1": 15765,
+        "2": 19514,
+        "other": 158
+      },
+      "post_type_counts_recorded": {
+        "1": 15765,
+        "2": 19514,
+        "4": 78,
+        "5": 78,
+        "7": 2
+      },
+      "projection_plus_writer_seconds_derived": 18.327,
+      "projection_seconds": 2.086,
+      "rows": 35437,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "post_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "parent_id",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "civicrm.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 828547983,
+      "table": "posts",
+      "tsv_bytes_recorded": 902814,
+      "unique_ids_recorded": 35437,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:35:54Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 16.241,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 42064773,
+      "year_rows": {
+        "2015": 6194,
+        "2016": 6179,
+        "2017": 4937,
+        "2018": 4382,
+        "2019": 3984,
+        "2020": 3099,
+        "2021": 2228,
+        "2022": 2018,
+        "2023": 1799,
+        "2024": 617
+      },
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/civicrm.stackexchange.com.users.projection.json",
+        "provenance": "evidence/provenance/civicrm.stackexchange.com.users.json",
+        "status": "parquet/_status/civicrm.stackexchange.com.users.json",
+        "writer": "evidence/receipts/civicrm.stackexchange.com.users.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:36:12Z",
+      "first_creation_utc": "2015-03-23T22:14:22Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T19:25:29Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 109,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 114805,
+      "parts": 10,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 16.14,
+      "projection_seconds": 0.283,
+      "rows": 11395,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "civicrm.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 90763024,
+      "table": "users",
+      "tsv_bytes_recorded": 210115,
+      "unique_ids_recorded": 11395,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:36:12Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 15.857,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 3665492,
+      "year_rows": {
+        "2015": 1371,
+        "2016": 1278,
+        "2017": 1286,
+        "2018": 1144,
+        "2019": 919,
+        "2020": 997,
+        "2021": 2124,
+        "2022": 983,
+        "2023": 1026,
+        "2024": 267
+      },
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/civicrm.stackexchange.com.votes.projection.json",
+        "provenance": "evidence/provenance/civicrm.stackexchange.com.votes.json",
+        "status": "parquet/_status/civicrm.stackexchange.com.votes.json",
+        "writer": "evidence/receipts/civicrm.stackexchange.com.votes.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:35:34Z",
+      "first_creation_utc": "2015-03-24T00:00:00Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T00:00:00Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 109,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 443527,
+      "parts": 10,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 18.776,
+      "projection_seconds": 1.168,
+      "rows": 72829,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "vote_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "civicrm.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 3212910180,
+      "table": "votes",
+      "tsv_bytes_recorded": 1539214,
+      "unique_ids_recorded": 72829,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:35:35Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 17.608,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 6600275,
+      "year_rows": {
+        "2015": 14665,
+        "2016": 12702,
+        "2017": 9528,
+        "2018": 9731,
+        "2019": 9179,
+        "2020": 5757,
+        "2021": 4227,
+        "2022": 3339,
+        "2023": 2736,
+        "2024": 965
+      },
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/codereview.stackexchange.com.posts.projection.json",
+        "provenance": "evidence/provenance/codereview.stackexchange.com.posts.json",
+        "status": "parquet/_status/codereview.stackexchange.com.posts.json",
+        "writer": "evidence/receipts/codereview.stackexchange.com.posts.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:03:31Z",
+      "first_creation_utc": "2008-09-06T22:17:14Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T23:16:27Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": 80259,
+      "observed_months": 163,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 2419646,
+      "parts": 17,
+      "post_type_counts_grouped": {
+        "1": 77533,
+        "2": 121846,
+        "other": 2726
+      },
+      "post_type_counts_recorded": {
+        "1": 77533,
+        "2": 121846,
+        "4": 1342,
+        "5": 1342,
+        "6": 36,
+        "7": 6
+      },
+      "projection_plus_writer_seconds_derived": 70.862,
+      "projection_seconds": 39.988,
+      "rows": 202105,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "post_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "parent_id",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "codereview.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 28893272309,
+      "table": "posts",
+      "tsv_bytes_recorded": 5456831,
+      "unique_ids_recorded": 202105,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:03:32Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 30.874,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 896536711,
+      "year_rows": {
+        "2008": 5,
+        "2009": 5,
+        "2010": 23,
+        "2011": 5871,
+        "2012": 9171,
+        "2013": 12627,
+        "2014": 27219,
+        "2015": 27566,
+        "2016": 25339,
+        "2017": 22398,
+        "2018": 17678,
+        "2019": 16561,
+        "2020": 14169,
+        "2021": 10035,
+        "2022": 7094,
+        "2023": 4961,
+        "2024": 1383
+      },
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/codereview.stackexchange.com.users.projection.json",
+        "provenance": "evidence/provenance/codereview.stackexchange.com.users.json",
+        "status": "parquet/_status/codereview.stackexchange.com.users.json",
+        "writer": "evidence/receipts/codereview.stackexchange.com.users.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:04:04Z",
+      "first_creation_utc": "2011-01-19T19:31:34Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T22:45:44Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 159,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 2169545,
+      "parts": 14,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 30.908,
+      "projection_seconds": 6.716,
+      "rows": 241571,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "codereview.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 34389575337,
+      "table": "users",
+      "tsv_bytes_recorded": 4800045,
+      "unique_ids_recorded": 241571,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:04:04Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 24.192,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 80068860,
+      "year_rows": {
+        "2011": 8460,
+        "2012": 9489,
+        "2013": 12558,
+        "2014": 21000,
+        "2015": 24423,
+        "2016": 28183,
+        "2017": 28090,
+        "2018": 28599,
+        "2019": 24053,
+        "2020": 19049,
+        "2021": 15109,
+        "2022": 11489,
+        "2023": 9165,
+        "2024": 1904
+      },
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/codereview.stackexchange.com.votes.projection.json",
+        "provenance": "evidence/provenance/codereview.stackexchange.com.votes.json",
+        "status": "parquet/_status/codereview.stackexchange.com.votes.json",
+        "writer": "evidence/receipts/codereview.stackexchange.com.votes.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:02:18Z",
+      "first_creation_utc": "2008-09-06T00:00:00Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T00:00:00Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 169,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 5696601,
+      "parts": 17,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 77.977,
+      "projection_seconds": 21.855,
+      "rows": 1028619,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "vote_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "codereview.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 607255369099,
+      "table": "votes",
+      "tsv_bytes_recorded": 23009022,
+      "unique_ids_recorded": 1028619,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:02:19Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 56.122,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 95415787,
+      "year_rows": {
+        "2008": 10,
+        "2009": 27,
+        "2010": 115,
+        "2011": 20507,
+        "2012": 34274,
+        "2013": 46487,
+        "2014": 152784,
+        "2015": 153910,
+        "2016": 125999,
+        "2017": 110578,
+        "2018": 98824,
+        "2019": 98478,
+        "2020": 77488,
+        "2021": 42380,
+        "2022": 33900,
+        "2023": 25213,
+        "2024": 7645
+      },
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/crafts.stackexchange.com.posts.projection.json",
+        "provenance": "evidence/provenance/crafts.stackexchange.com.posts.json",
+        "status": "parquet/_status/crafts.stackexchange.com.posts.json",
+        "writer": "evidence/receipts/crafts.stackexchange.com.posts.writer.json"
+      },
+      "finished_at_utc": "2026-11-29T16:37:46Z",
+      "first_creation_utc": "2016-04-26T19:30:14Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-30T08:09:52Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": 2681,
+      "observed_months": 96,
+      "origin": "previous_verified_run",
+      "parquet_bytes_actual": 95007,
+      "parts": 9,
+      "post_type_counts_grouped": {
+        "1": 2305,
+        "2": 4280,
+        "other": 376
+      },
+      "post_type_counts_recorded": {
+        "1": 2305,
+        "2": 4280,
+        "4": 184,
+        "5": 184,
+        "6": 7,
+        "7": 1
+      },
+      "projection_plus_writer_seconds_derived": 17.285,
+      "projection_seconds": 0.356,
+      "rows": 6961,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "post_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "parent_id",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "crafts.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 42888823,
+      "table": "posts",
+      "tsv_bytes_recorded": 171280,
+      "unique_ids_recorded": 6961,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-29T16:37:46Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 16.929,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 10620735,
+      "year_rows": {
+        "2016": 1467,
+        "2017": 956,
+        "2018": 894,
+        "2019": 887,
+        "2020": 832,
+        "2021": 810,
+        "2022": 519,
+        "2023": 485,
+        "2024": 111
+      },
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/crafts.stackexchange.com.users.projection.json",
+        "provenance": "evidence/provenance/crafts.stackexchange.com.users.json",
+        "status": "parquet/_status/crafts.stackexchange.com.users.json",
+        "writer": "evidence/receipts/crafts.stackexchange.com.users.writer.json"
+      },
+      "finished_at_utc": "2026-11-29T16:38:04Z",
+      "first_creation_utc": "2016-04-25T20:11:50Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T17:50:21Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 96,
+      "origin": "previous_verified_run",
+      "parquet_bytes_actual": 131908,
+      "parts": 9,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 16.433,
+      "projection_seconds": 0.359,
+      "rows": 13616,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "crafts.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 133271162,
+      "table": "users",
+      "tsv_bytes_recorded": 254072,
+      "unique_ids_recorded": 13616,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-29T16:38:04Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 16.074,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 5621708,
+      "year_rows": {
+        "2016": 1334,
+        "2017": 1466,
+        "2018": 1316,
+        "2019": 1110,
+        "2020": 1088,
+        "2021": 2022,
+        "2022": 3479,
+        "2023": 1467,
+        "2024": 334
+      },
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/crafts.stackexchange.com.votes.projection.json",
+        "provenance": "evidence/provenance/crafts.stackexchange.com.votes.json",
+        "status": "parquet/_status/crafts.stackexchange.com.votes.json",
+        "writer": "evidence/receipts/crafts.stackexchange.com.votes.writer.json"
+      },
+      "finished_at_utc": "2026-11-29T16:38:21Z",
+      "first_creation_utc": "2016-04-26T00:00:00Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-30T00:00:00Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 96,
+      "origin": "previous_verified_run",
+      "parquet_bytes_actual": 197338,
+      "parts": 9,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 16.429,
+      "projection_seconds": 0.476,
+      "rows": 30500,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "vote_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "crafts.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 689964088,
+      "table": "votes",
+      "tsv_bytes_recorded": 640790,
+      "unique_ids_recorded": 30500,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-29T16:38:21Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 15.953,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 2739736,
+      "year_rows": {
+        "2016": 6567,
+        "2017": 3534,
+        "2018": 3796,
+        "2019": 3525,
+        "2020": 4024,
+        "2021": 4127,
+        "2022": 2485,
+        "2023": 2015,
+        "2024": 427
+      },
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/cstheory.stackexchange.com.posts.projection.json",
+        "provenance": "evidence/provenance/cstheory.stackexchange.com.posts.json",
+        "status": "parquet/_status/cstheory.stackexchange.com.posts.json",
+        "writer": "evidence/receipts/cstheory.stackexchange.com.posts.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:29:00Z",
+      "first_creation_utc": "2010-08-16T19:46:06Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T22:03:56Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": 13208,
+      "observed_months": 164,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 373241,
+      "parts": 15,
+      "post_type_counts_grouped": {
+        "1": 12858,
+        "2": 16869,
+        "other": 350
+      },
+      "post_type_counts_recorded": {
+        "1": 12858,
+        "2": 16869,
+        "3": 2,
+        "4": 164,
+        "5": 164,
+        "6": 15,
+        "7": 5
+      },
+      "projection_plus_writer_seconds_derived": 22.048,
+      "projection_seconds": 2.663,
+      "rows": 30077,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "post_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "parent_id",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "cstheory.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 737858955,
+      "table": "posts",
+      "tsv_bytes_recorded": 763398,
+      "unique_ids_recorded": 30077,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:29:00Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 19.385,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 54357840,
+      "year_rows": {
+        "2010": 3632,
+        "2011": 4440,
+        "2012": 3139,
+        "2013": 3042,
+        "2014": 3117,
+        "2015": 2288,
+        "2016": 1508,
+        "2017": 1655,
+        "2018": 1442,
+        "2019": 1243,
+        "2020": 1187,
+        "2021": 1092,
+        "2022": 942,
+        "2023": 1042,
+        "2024": 308
+      },
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/cstheory.stackexchange.com.users.projection.json",
+        "provenance": "evidence/provenance/cstheory.stackexchange.com.users.json",
+        "status": "parquet/_status/cstheory.stackexchange.com.users.json",
+        "writer": "evidence/receipts/cstheory.stackexchange.com.users.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:29:22Z",
+      "first_creation_utc": "2010-08-16T17:43:14Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T23:41:29Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 164,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 470646,
+      "parts": 15,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 20.603,
+      "projection_seconds": 1.319,
+      "rows": 50286,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "cstheory.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 1886479238,
+      "table": "users",
+      "tsv_bytes_recorded": 960312,
+      "unique_ids_recorded": 50286,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:29:22Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 19.284,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 17265518,
+      "year_rows": {
+        "2010": 2040,
+        "2011": 3835,
+        "2012": 3887,
+        "2013": 5174,
+        "2014": 4098,
+        "2015": 3914,
+        "2016": 4438,
+        "2017": 4068,
+        "2018": 3422,
+        "2019": 2992,
+        "2020": 3170,
+        "2021": 3415,
+        "2022": 2770,
+        "2023": 2517,
+        "2024": 546
+      },
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/cstheory.stackexchange.com.votes.projection.json",
+        "provenance": "evidence/provenance/cstheory.stackexchange.com.votes.json",
+        "status": "parquet/_status/cstheory.stackexchange.com.votes.json",
+        "writer": "evidence/receipts/cstheory.stackexchange.com.votes.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:28:36Z",
+      "first_creation_utc": "2010-08-16T00:00:00Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T00:00:00Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 164,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 1601220,
+      "parts": 15,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 31.938,
+      "projection_seconds": 4.671,
+      "rows": 280775,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "vote_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "cstheory.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 49508215905,
+      "table": "votes",
+      "tsv_bytes_recorded": 6175772,
+      "unique_ids_recorded": 280775,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:28:36Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 27.267,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 25647437,
+      "year_rows": {
+        "2010": 29775,
+        "2011": 38985,
+        "2012": 32476,
+        "2013": 29944,
+        "2014": 32354,
+        "2015": 22870,
+        "2016": 16865,
+        "2017": 16700,
+        "2018": 13998,
+        "2019": 11593,
+        "2020": 10927,
+        "2021": 9267,
+        "2022": 6344,
+        "2023": 6658,
+        "2024": 2019
+      },
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/diy.stackexchange.com.posts.projection.json",
+        "provenance": "evidence/provenance/diy.stackexchange.com.posts.json",
+        "status": "parquet/_status/diy.stackexchange.com.posts.json",
+        "writer": "evidence/receipts/diy.stackexchange.com.posts.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:18:41Z",
+      "first_creation_utc": "2010-07-21T19:14:06Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T23:06:47Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": 85291,
+      "observed_months": 165,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 2680463,
+      "parts": 15,
+      "post_type_counts_grouped": {
+        "1": 84628,
+        "2": 138269,
+        "other": 663
+      },
+      "post_type_counts_recorded": {
+        "1": 84628,
+        "2": 138269,
+        "4": 321,
+        "5": 321,
+        "6": 16,
+        "7": 5
+      },
+      "projection_plus_writer_seconds_derived": 40.091,
+      "projection_seconds": 15.173,
+      "rows": 223560,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "post_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "parent_id",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "diy.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 34014470750,
+      "table": "posts",
+      "tsv_bytes_recorded": 6056748,
+      "unique_ids_recorded": 223560,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:18:42Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 24.918,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 285682789,
+      "year_rows": {
+        "2010": 3583,
+        "2011": 6667,
+        "2012": 7961,
+        "2013": 9452,
+        "2014": 12122,
+        "2015": 16304,
+        "2016": 18818,
+        "2017": 18278,
+        "2018": 17481,
+        "2019": 22181,
+        "2020": 24530,
+        "2021": 20928,
+        "2022": 18256,
+        "2023": 22093,
+        "2024": 4906
+      },
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/diy.stackexchange.com.users.projection.json",
+        "provenance": "evidence/provenance/diy.stackexchange.com.users.json",
+        "status": "parquet/_status/diy.stackexchange.com.users.json",
+        "writer": "evidence/receipts/diy.stackexchange.com.users.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:19:07Z",
+      "first_creation_utc": "2010-07-21T15:10:35Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T23:04:03Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 165,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 1226727,
+      "parts": 15,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 24.156,
+      "projection_seconds": 3.06,
+      "rows": 134964,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "diy.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 13302532931,
+      "table": "users",
+      "tsv_bytes_recorded": 2656854,
+      "unique_ids_recorded": 134964,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:19:07Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 21.096,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 35892790,
+      "year_rows": {
+        "2010": 1172,
+        "2011": 2790,
+        "2012": 3457,
+        "2013": 4544,
+        "2014": 5914,
+        "2015": 8323,
+        "2016": 10610,
+        "2017": 13675,
+        "2018": 12828,
+        "2019": 13218,
+        "2020": 14385,
+        "2021": 12711,
+        "2022": 11395,
+        "2023": 15486,
+        "2024": 4456
+      },
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/diy.stackexchange.com.votes.projection.json",
+        "provenance": "evidence/provenance/diy.stackexchange.com.votes.json",
+        "status": "parquet/_status/diy.stackexchange.com.votes.json",
+        "writer": "evidence/receipts/diy.stackexchange.com.votes.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:18:00Z",
+      "first_creation_utc": "2010-07-21T00:00:00Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T00:00:00Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 165,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 3639590,
+      "parts": 15,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 51.173,
+      "projection_seconds": 11.724,
+      "rows": 663820,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "vote_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "diy.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 247038025655,
+      "table": "votes",
+      "tsv_bytes_recorded": 14733739,
+      "unique_ids_recorded": 663820,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:18:00Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 39.449,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 61401335,
+      "year_rows": {
+        "2010": 12557,
+        "2011": 28737,
+        "2012": 34724,
+        "2013": 28610,
+        "2014": 27570,
+        "2015": 40044,
+        "2016": 47724,
+        "2017": 43037,
+        "2018": 41971,
+        "2019": 57366,
+        "2020": 71554,
+        "2021": 71470,
+        "2022": 66966,
+        "2023": 75539,
+        "2024": 15951
+      },
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/elementaryos.stackexchange.com.posts.projection.json",
+        "provenance": "evidence/provenance/elementaryos.stackexchange.com.posts.json",
+        "status": "parquet/_status/elementaryos.stackexchange.com.posts.json",
+        "writer": "evidence/receipts/elementaryos.stackexchange.com.posts.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:37:46Z",
+      "first_creation_utc": "2015-06-30T16:59:11Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T15:56:16Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": 8607,
+      "observed_months": 106,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 234864,
+      "parts": 10,
+      "post_type_counts_grouped": {
+        "1": 8252,
+        "2": 10051,
+        "other": 355
+      },
+      "post_type_counts_recorded": {
+        "1": 8252,
+        "2": 10051,
+        "4": 175,
+        "5": 175,
+        "6": 5
+      },
+      "projection_plus_writer_seconds_derived": 17.491,
+      "projection_seconds": 1.085,
+      "rows": 18658,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "post_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "parent_id",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "elementaryos.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 259678777,
+      "table": "posts",
+      "tsv_bytes_recorded": 470350,
+      "unique_ids_recorded": 18658,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:37:46Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 16.406,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 20842968,
+      "year_rows": {
+        "2015": 3111,
+        "2016": 3959,
+        "2017": 2958,
+        "2018": 2179,
+        "2019": 2235,
+        "2020": 2172,
+        "2021": 1452,
+        "2022": 363,
+        "2023": 191,
+        "2024": 38
+      },
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/elementaryos.stackexchange.com.users.projection.json",
+        "provenance": "evidence/provenance/elementaryos.stackexchange.com.users.json",
+        "status": "parquet/_status/elementaryos.stackexchange.com.users.json",
+        "writer": "evidence/receipts/elementaryos.stackexchange.com.users.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:38:04Z",
+      "first_creation_utc": "2015-06-29T21:19:31Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T15:41:56Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 106,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 258585,
+      "parts": 10,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 16.592,
+      "projection_seconds": 0.662,
+      "rows": 27658,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "elementaryos.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 475899792,
+      "table": "users",
+      "tsv_bytes_recorded": 523480,
+      "unique_ids_recorded": 27658,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:38:05Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 15.93,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 8851625,
+      "year_rows": {
+        "2015": 2126,
+        "2016": 3640,
+        "2017": 4012,
+        "2018": 3626,
+        "2019": 3137,
+        "2020": 3607,
+        "2021": 2922,
+        "2022": 3380,
+        "2023": 988,
+        "2024": 220
+      },
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/elementaryos.stackexchange.com.votes.projection.json",
+        "provenance": "evidence/provenance/elementaryos.stackexchange.com.votes.json",
+        "status": "parquet/_status/elementaryos.stackexchange.com.votes.json",
+        "writer": "evidence/receipts/elementaryos.stackexchange.com.votes.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:37:27Z",
+      "first_creation_utc": "2015-06-30T00:00:00Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-27T00:00:00Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 106,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 256096,
+      "parts": 10,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 16.983,
+      "projection_seconds": 0.635,
+      "rows": 39791,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "vote_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "elementaryos.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 1016315394,
+      "table": "votes",
+      "tsv_bytes_recorded": 845399,
+      "unique_ids_recorded": 39791,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:37:27Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 16.348,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 3588526,
+      "year_rows": {
+        "2015": 10013,
+        "2016": 8981,
+        "2017": 5365,
+        "2018": 5126,
+        "2019": 4519,
+        "2020": 2954,
+        "2021": 1857,
+        "2022": 545,
+        "2023": 390,
+        "2024": 41
+      },
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/fitness.stackexchange.com.posts.projection.json",
+        "provenance": "evidence/provenance/fitness.stackexchange.com.posts.json",
+        "status": "parquet/_status/fitness.stackexchange.com.posts.json",
+        "writer": "evidence/receipts/fitness.stackexchange.com.posts.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:32:32Z",
+      "first_creation_utc": "2011-03-01T19:49:22Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-30T19:36:43Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": 10533,
+      "observed_months": 157,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 372857,
+      "parts": 14,
+      "post_type_counts_grouped": {
+        "1": 10217,
+        "2": 19171,
+        "other": 316
+      },
+      "post_type_counts_recorded": {
+        "1": 10217,
+        "2": 19171,
+        "4": 154,
+        "5": 154,
+        "6": 7,
+        "7": 1
+      },
+      "projection_plus_writer_seconds_derived": 21.107,
+      "projection_seconds": 2.281,
+      "rows": 29704,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "post_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "parent_id",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "fitness.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 693660928,
+      "table": "posts",
+      "tsv_bytes_recorded": 761277,
+      "unique_ids_recorded": 29704,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:32:32Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 18.826,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 44871779,
+      "year_rows": {
+        "2011": 3926,
+        "2012": 3621,
+        "2013": 2987,
+        "2014": 3318,
+        "2015": 3569,
+        "2016": 2764,
+        "2017": 2047,
+        "2018": 1907,
+        "2019": 1364,
+        "2020": 1443,
+        "2021": 1069,
+        "2022": 746,
+        "2023": 781,
+        "2024": 162
+      },
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/fitness.stackexchange.com.users.projection.json",
+        "provenance": "evidence/provenance/fitness.stackexchange.com.users.json",
+        "status": "parquet/_status/fitness.stackexchange.com.users.json",
+        "writer": "evidence/receipts/fitness.stackexchange.com.users.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:32:56Z",
+      "first_creation_utc": "2011-03-01T01:15:13Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T12:47:37Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 157,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 277654,
+      "parts": 14,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 22.433,
+      "projection_seconds": 0.78,
+      "rows": 28890,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "fitness.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 621411256,
+      "table": "users",
+      "tsv_bytes_recorded": 546676,
+      "unique_ids_recorded": 28890,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:32:56Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 21.653,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 10537058,
+      "year_rows": {
+        "2011": 2286,
+        "2012": 1946,
+        "2013": 2065,
+        "2014": 2587,
+        "2015": 2845,
+        "2016": 2899,
+        "2017": 2777,
+        "2018": 2427,
+        "2019": 2105,
+        "2020": 1931,
+        "2021": 1813,
+        "2022": 1441,
+        "2023": 1410,
+        "2024": 358
+      },
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/fitness.stackexchange.com.votes.projection.json",
+        "provenance": "evidence/provenance/fitness.stackexchange.com.votes.json",
+        "status": "parquet/_status/fitness.stackexchange.com.votes.json",
+        "writer": "evidence/receipts/fitness.stackexchange.com.votes.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:32:10Z",
+      "first_creation_utc": "2011-03-01T00:00:00Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T00:00:00Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 157,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 710955,
+      "parts": 14,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 22.761,
+      "projection_seconds": 1.954,
+      "rows": 116840,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "vote_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "fitness.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 9423777181,
+      "table": "votes",
+      "tsv_bytes_recorded": 2522327,
+      "unique_ids_recorded": 116840,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:32:10Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 20.807,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 10629807,
+      "year_rows": {
+        "2011": 16711,
+        "2012": 14777,
+        "2013": 13117,
+        "2014": 9884,
+        "2015": 13315,
+        "2016": 10091,
+        "2017": 7306,
+        "2018": 8338,
+        "2019": 4880,
+        "2020": 6398,
+        "2021": 4560,
+        "2022": 4129,
+        "2023": 2689,
+        "2024": 645
+      },
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/gaming.stackexchange.com.posts.projection.json",
+        "provenance": "evidence/provenance/gaming.stackexchange.com.posts.json",
+        "status": "parquet/_status/gaming.stackexchange.com.posts.json",
+        "writer": "evidence/receipts/gaming.stackexchange.com.posts.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:16:36Z",
+      "first_creation_utc": "2009-08-01T23:52:44Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T22:41:25Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": 109031,
+      "observed_months": 169,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 3259360,
+      "parts": 16,
+      "post_type_counts_grouped": {
+        "1": 100896,
+        "2": 163928,
+        "other": 8135
+      },
+      "post_type_counts_recorded": {
+        "1": 100896,
+        "2": 163928,
+        "3": 19,
+        "4": 4011,
+        "5": 4011,
+        "6": 89,
+        "7": 5
+      },
+      "projection_plus_writer_seconds_derived": 44.532,
+      "projection_seconds": 16.764,
+      "rows": 272959,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "post_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "parent_id",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "gaming.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 54072680035,
+      "table": "posts",
+      "tsv_bytes_recorded": 7403919,
+      "unique_ids_recorded": 272959,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:16:36Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 27.768,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 293107321,
+      "year_rows": {
+        "2009": 10,
+        "2010": 10018,
+        "2011": 24953,
+        "2012": 39513,
+        "2013": 32213,
+        "2014": 30862,
+        "2015": 31744,
+        "2016": 31888,
+        "2017": 18457,
+        "2018": 11750,
+        "2019": 11871,
+        "2020": 10822,
+        "2021": 9230,
+        "2022": 5032,
+        "2023": 3801,
+        "2024": 795
+      },
+      "years": [
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/gaming.stackexchange.com.users.projection.json",
+        "provenance": "evidence/provenance/gaming.stackexchange.com.users.json",
+        "status": "parquet/_status/gaming.stackexchange.com.users.json",
+        "writer": "evidence/receipts/gaming.stackexchange.com.users.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:17:06Z",
+      "first_creation_utc": "2010-07-07T15:15:00Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T23:25:45Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 165,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 1917818,
+      "parts": 15,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 28.591,
+      "projection_seconds": 5.178,
+      "rows": 212535,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "gaming.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 37588658167,
+      "table": "users",
+      "tsv_bytes_recorded": 4242398,
+      "unique_ids_recorded": 212535,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:17:06Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 23.413,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 64096015,
+      "year_rows": {
+        "2010": 4126,
+        "2011": 8197,
+        "2012": 12795,
+        "2013": 12946,
+        "2014": 14565,
+        "2015": 16275,
+        "2016": 20874,
+        "2017": 23407,
+        "2018": 18517,
+        "2019": 17039,
+        "2020": 19407,
+        "2021": 17818,
+        "2022": 13333,
+        "2023": 10917,
+        "2024": 2319
+      },
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/gaming.stackexchange.com.votes.projection.json",
+        "provenance": "evidence/provenance/gaming.stackexchange.com.votes.json",
+        "status": "parquet/_status/gaming.stackexchange.com.votes.json",
+        "writer": "evidence/receipts/gaming.stackexchange.com.votes.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:15:51Z",
+      "first_creation_utc": "2009-08-01T00:00:00Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T00:00:00Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 173,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 9559050,
+      "parts": 16,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 112.558,
+      "projection_seconds": 29.416,
+      "rows": 1682904,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "vote_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "gaming.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 1603155110226,
+      "table": "votes",
+      "tsv_bytes_recorded": 38317552,
+      "unique_ids_recorded": 1682904,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:15:51Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 83.142,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 156797146,
+      "year_rows": {
+        "2009": 60,
+        "2010": 53956,
+        "2011": 163093,
+        "2012": 226631,
+        "2013": 201204,
+        "2014": 173283,
+        "2015": 182338,
+        "2016": 198922,
+        "2017": 125588,
+        "2018": 86938,
+        "2019": 88771,
+        "2020": 70413,
+        "2021": 54581,
+        "2022": 31131,
+        "2023": 21102,
+        "2024": 4893
+      },
+      "years": [
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/gardening.stackexchange.com.posts.projection.json",
+        "provenance": "evidence/provenance/gardening.stackexchange.com.posts.json",
+        "status": "parquet/_status/gardening.stackexchange.com.posts.json",
+        "writer": "evidence/receipts/gardening.stackexchange.com.posts.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:30:15Z",
+      "first_creation_utc": "2010-07-22T12:17:38Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T20:07:29Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": 18734,
+      "observed_months": 160,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 544992,
+      "parts": 15,
+      "post_type_counts_grouped": {
+        "1": 17860,
+        "2": 25421,
+        "other": 874
+      },
+      "post_type_counts_recorded": {
+        "1": 17860,
+        "2": 25421,
+        "4": 433,
+        "5": 433,
+        "6": 6,
+        "7": 2
+      },
+      "projection_plus_writer_seconds_derived": 22.171,
+      "projection_seconds": 2.96,
+      "rows": 44155,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "post_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "parent_id",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "gardening.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 1486777190,
+      "table": "posts",
+      "tsv_bytes_recorded": 1127339,
+      "unique_ids_recorded": 44155,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:30:15Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 19.211,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 56413362,
+      "year_rows": {
+        "2010": 11,
+        "2011": 3058,
+        "2012": 2271,
+        "2013": 1916,
+        "2014": 2908,
+        "2015": 3306,
+        "2016": 5275,
+        "2017": 4900,
+        "2018": 4796,
+        "2019": 4314,
+        "2020": 4316,
+        "2021": 3123,
+        "2022": 1715,
+        "2023": 1873,
+        "2024": 373
+      },
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/gardening.stackexchange.com.users.projection.json",
+        "provenance": "evidence/provenance/gardening.stackexchange.com.users.json",
+        "status": "parquet/_status/gardening.stackexchange.com.users.json",
+        "writer": "evidence/receipts/gardening.stackexchange.com.users.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:30:36Z",
+      "first_creation_utc": "2011-06-08T17:07:46Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T19:59:30Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 154,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 279153,
+      "parts": 14,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 19.914,
+      "projection_seconds": 1.252,
+      "rows": 29094,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "gardening.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 721623481,
+      "table": "users",
+      "tsv_bytes_recorded": 553046,
+      "unique_ids_recorded": 29094,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:30:37Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 18.662,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 9642854,
+      "year_rows": {
+        "2011": 820,
+        "2012": 834,
+        "2013": 948,
+        "2014": 1304,
+        "2015": 1618,
+        "2016": 2253,
+        "2017": 2879,
+        "2018": 3007,
+        "2019": 3035,
+        "2020": 3635,
+        "2021": 3059,
+        "2022": 2390,
+        "2023": 2643,
+        "2024": 669
+      },
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/gardening.stackexchange.com.votes.projection.json",
+        "provenance": "evidence/provenance/gardening.stackexchange.com.votes.json",
+        "status": "parquet/_status/gardening.stackexchange.com.votes.json",
+        "writer": "evidence/receipts/gardening.stackexchange.com.votes.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:29:51Z",
+      "first_creation_utc": "2010-07-22T00:00:00Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T00:00:00Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 163,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 1056792,
+      "parts": 15,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 26.445,
+      "projection_seconds": 3.058,
+      "rows": 181160,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "vote_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "gardening.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 19127255016,
+      "table": "votes",
+      "tsv_bytes_recorded": 3935707,
+      "unique_ids_recorded": 181160,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:29:51Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 23.387,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 16517023,
+      "year_rows": {
+        "2010": 29,
+        "2011": 18262,
+        "2012": 10904,
+        "2013": 6353,
+        "2014": 14505,
+        "2015": 13861,
+        "2016": 29708,
+        "2017": 26863,
+        "2018": 17607,
+        "2019": 8778,
+        "2020": 11198,
+        "2021": 9252,
+        "2022": 5338,
+        "2023": 6927,
+        "2024": 1575
+      },
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/interpersonal.stackexchange.com.posts.projection.json",
+        "provenance": "evidence/provenance/interpersonal.stackexchange.com.posts.json",
+        "status": "parquet/_status/interpersonal.stackexchange.com.posts.json",
+        "writer": "evidence/receipts/interpersonal.stackexchange.com.posts.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:31:27Z",
+      "first_creation_utc": "2017-06-27T17:23:39Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-30T15:51:15Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": 4385,
+      "observed_months": 82,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 223023,
+      "parts": 8,
+      "post_type_counts_grouped": {
+        "1": 3929,
+        "2": 14381,
+        "other": 456
+      },
+      "post_type_counts_recorded": {
+        "1": 3929,
+        "2": 14381,
+        "4": 225,
+        "5": 225,
+        "6": 5,
+        "7": 1
+      },
+      "projection_plus_writer_seconds_derived": 16.774,
+      "projection_seconds": 2.019,
+      "rows": 18766,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "post_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "parent_id",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "interpersonal.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 238611237,
+      "table": "posts",
+      "tsv_bytes_recorded": 482261,
+      "unique_ids_recorded": 18766,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:31:27Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 14.755,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 42637073,
+      "year_rows": {
+        "2017": 6614,
+        "2018": 8416,
+        "2019": 2084,
+        "2020": 924,
+        "2021": 388,
+        "2022": 183,
+        "2023": 137,
+        "2024": 20
+      },
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/interpersonal.stackexchange.com.users.projection.json",
+        "provenance": "evidence/provenance/interpersonal.stackexchange.com.users.json",
+        "status": "parquet/_status/interpersonal.stackexchange.com.users.json",
+        "writer": "evidence/receipts/interpersonal.stackexchange.com.users.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:31:44Z",
+      "first_creation_utc": "2017-06-26T21:49:21Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T23:48:24Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 82,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 291718,
+      "parts": 8,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 15.884,
+      "projection_seconds": 0.851,
+      "rows": 31468,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "interpersonal.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 600432390,
+      "table": "users",
+      "tsv_bytes_recorded": 596190,
+      "unique_ids_recorded": 31468,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:31:44Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 15.033,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 11528061,
+      "year_rows": {
+        "2017": 9263,
+        "2018": 10910,
+        "2019": 3090,
+        "2020": 2363,
+        "2021": 2177,
+        "2022": 1775,
+        "2023": 1581,
+        "2024": 309
+      },
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/interpersonal.stackexchange.com.votes.projection.json",
+        "provenance": "evidence/provenance/interpersonal.stackexchange.com.votes.json",
+        "status": "parquet/_status/interpersonal.stackexchange.com.votes.json",
+        "writer": "evidence/receipts/interpersonal.stackexchange.com.votes.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:31:09Z",
+      "first_creation_utc": "2017-06-27T00:00:00Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T00:00:00Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 82,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 1555255,
+      "parts": 8,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 30.103,
+      "projection_seconds": 5.501,
+      "rows": 302950,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "vote_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "interpersonal.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 50366003636,
+      "table": "votes",
+      "tsv_bytes_recorded": 6658653,
+      "unique_ids_recorded": 302950,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:31:09Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 24.602,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 27659591,
+      "year_rows": {
+        "2017": 88669,
+        "2018": 152878,
+        "2019": 36128,
+        "2020": 13906,
+        "2021": 5578,
+        "2022": 2947,
+        "2023": 2318,
+        "2024": 526
+      },
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/italian.stackexchange.com.posts.projection.json",
+        "provenance": "evidence/provenance/italian.stackexchange.com.posts.json",
+        "status": "parquet/_status/italian.stackexchange.com.posts.json",
+        "writer": "evidence/receipts/italian.stackexchange.com.posts.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:38:44Z",
+      "first_creation_utc": "2013-11-05T20:22:07Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-30T14:55:11Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": 3950,
+      "observed_months": 125,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 129721,
+      "parts": 12,
+      "post_type_counts_grouped": {
+        "1": 3785,
+        "2": 5582,
+        "other": 165
+      },
+      "post_type_counts_recorded": {
+        "1": 3785,
+        "2": 5582,
+        "4": 82,
+        "5": 82,
+        "7": 1
+      },
+      "projection_plus_writer_seconds_derived": 17.952,
+      "projection_seconds": 0.658,
+      "rows": 9532,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "post_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "parent_id",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "italian.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 76157529,
+      "table": "posts",
+      "tsv_bytes_recorded": 237193,
+      "unique_ids_recorded": 9532,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:38:44Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 17.294,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 13703238,
+      "year_rows": {
+        "2013": 530,
+        "2014": 1182,
+        "2015": 1450,
+        "2016": 1296,
+        "2017": 942,
+        "2018": 1170,
+        "2019": 1125,
+        "2020": 886,
+        "2021": 326,
+        "2022": 306,
+        "2023": 257,
+        "2024": 62
+      },
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/italian.stackexchange.com.users.projection.json",
+        "provenance": "evidence/provenance/italian.stackexchange.com.users.json",
+        "status": "parquet/_status/italian.stackexchange.com.users.json",
+        "writer": "evidence/receipts/italian.stackexchange.com.users.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:39:03Z",
+      "first_creation_utc": "2013-11-05T18:11:00Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T13:34:45Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 125,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 97201,
+      "parts": 12,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 17.253,
+      "projection_seconds": 0.254,
+      "rows": 9228,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "italian.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 46905371,
+      "table": "users",
+      "tsv_bytes_recorded": 167591,
+      "unique_ids_recorded": 9228,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:39:03Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 16.999,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 3334518,
+      "year_rows": {
+        "2013": 305,
+        "2014": 672,
+        "2015": 866,
+        "2016": 940,
+        "2017": 910,
+        "2018": 846,
+        "2019": 831,
+        "2020": 861,
+        "2021": 1266,
+        "2022": 767,
+        "2023": 804,
+        "2024": 160
+      },
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/italian.stackexchange.com.votes.projection.json",
+        "provenance": "evidence/provenance/italian.stackexchange.com.votes.json",
+        "status": "parquet/_status/italian.stackexchange.com.votes.json",
+        "writer": "evidence/receipts/italian.stackexchange.com.votes.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:38:25Z",
+      "first_creation_utc": "2013-11-05T00:00:00Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T00:00:00Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 125,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 271528,
+      "parts": 12,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 18.358,
+      "projection_seconds": 0.712,
+      "rows": 42945,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "vote_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "italian.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 1239561562,
+      "table": "votes",
+      "tsv_bytes_recorded": 908325,
+      "unique_ids_recorded": 42945,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:38:25Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 17.646,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 3869154,
+      "year_rows": {
+        "2013": 2580,
+        "2014": 5421,
+        "2015": 7843,
+        "2016": 4865,
+        "2017": 4180,
+        "2018": 5087,
+        "2019": 5485,
+        "2020": 3355,
+        "2021": 1509,
+        "2022": 1380,
+        "2023": 958,
+        "2024": 282
+      },
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/japanese.stackexchange.com.posts.projection.json",
+        "provenance": "evidence/provenance/japanese.stackexchange.com.posts.json",
+        "status": "parquet/_status/japanese.stackexchange.com.posts.json",
+        "writer": "evidence/receipts/japanese.stackexchange.com.posts.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:25:05Z",
+      "first_creation_utc": "2011-05-31T18:51:07Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T16:23:25Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": 29906,
+      "observed_months": 155,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 860469,
+      "parts": 14,
+      "post_type_counts_grouped": {
+        "1": 29273,
+        "2": 41017,
+        "other": 633
+      },
+      "post_type_counts_recorded": {
+        "1": 29273,
+        "2": 41017,
+        "4": 312,
+        "5": 312,
+        "6": 7,
+        "7": 2
+      },
+      "projection_plus_writer_seconds_derived": 24.243,
+      "projection_seconds": 5.069,
+      "rows": 70923,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "post_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "parent_id",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "japanese.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 3642820729,
+      "table": "posts",
+      "tsv_bytes_recorded": 1831270,
+      "unique_ids_recorded": 70923,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:25:05Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 19.174,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 97197777,
+      "year_rows": {
+        "2011": 3901,
+        "2012": 3472,
+        "2013": 2805,
+        "2014": 4520,
+        "2015": 6279,
+        "2016": 8163,
+        "2017": 9153,
+        "2018": 6991,
+        "2019": 6031,
+        "2020": 5834,
+        "2021": 4662,
+        "2022": 4502,
+        "2023": 3819,
+        "2024": 791
+      },
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/japanese.stackexchange.com.users.projection.json",
+        "provenance": "evidence/provenance/japanese.stackexchange.com.users.json",
+        "status": "parquet/_status/japanese.stackexchange.com.users.json",
+        "writer": "evidence/receipts/japanese.stackexchange.com.users.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:25:27Z",
+      "first_creation_utc": "2011-05-31T17:50:25Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T22:41:36Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 155,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 375080,
+      "parts": 14,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 19.827,
+      "projection_seconds": 0.99,
+      "rows": 39934,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "japanese.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 1264594151,
+      "table": "users",
+      "tsv_bytes_recorded": 760877,
+      "unique_ids_recorded": 39934,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:25:27Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 18.837,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 12510235,
+      "year_rows": {
+        "2011": 889,
+        "2012": 868,
+        "2013": 1171,
+        "2014": 2177,
+        "2015": 2448,
+        "2016": 3441,
+        "2017": 4635,
+        "2018": 4098,
+        "2019": 3928,
+        "2020": 3871,
+        "2021": 3612,
+        "2022": 5089,
+        "2023": 2936,
+        "2024": 771
+      },
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/japanese.stackexchange.com.votes.projection.json",
+        "provenance": "evidence/provenance/japanese.stackexchange.com.votes.json",
+        "status": "parquet/_status/japanese.stackexchange.com.votes.json",
+        "writer": "evidence/receipts/japanese.stackexchange.com.votes.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:24:39Z",
+      "first_creation_utc": "2011-05-31T00:00:00Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T00:00:00Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 155,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 1730499,
+      "parts": 14,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 31.413,
+      "projection_seconds": 5.106,
+      "rows": 306662,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "vote_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "japanese.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 66284697063,
+      "table": "votes",
+      "tsv_bytes_recorded": 6746216,
+      "unique_ids_recorded": 306662,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:24:39Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 26.307,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 28074767,
+      "year_rows": {
+        "2011": 21293,
+        "2012": 19475,
+        "2013": 11897,
+        "2014": 20794,
+        "2015": 24930,
+        "2016": 32457,
+        "2017": 36329,
+        "2018": 31557,
+        "2019": 30630,
+        "2020": 24363,
+        "2021": 19944,
+        "2022": 17310,
+        "2023": 12570,
+        "2024": 3113
+      },
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/mechanics.stackexchange.com.posts.projection.json",
+        "provenance": "evidence/provenance/mechanics.stackexchange.com.posts.json",
+        "status": "parquet/_status/mechanics.stackexchange.com.posts.json",
+        "writer": "evidence/receipts/mechanics.stackexchange.com.posts.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:26:25Z",
+      "first_creation_utc": "2010-11-26T10:30:57Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T22:03:31Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": 28624,
+      "observed_months": 158,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 826321,
+      "parts": 15,
+      "post_type_counts_grouped": {
+        "1": 27266,
+        "2": 39329,
+        "other": 1358
+      },
+      "post_type_counts_recorded": {
+        "1": 27266,
+        "2": 39329,
+        "4": 670,
+        "5": 670,
+        "6": 15,
+        "7": 3
+      },
+      "projection_plus_writer_seconds_derived": 24.904,
+      "projection_seconds": 4.33,
+      "rows": 67953,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "post_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "parent_id",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "mechanics.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 3070451932,
+      "table": "posts",
+      "tsv_bytes_recorded": 1747107,
+      "unique_ids_recorded": 67953,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:26:25Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 20.574,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 80297604,
+      "year_rows": {
+        "2010": 3,
+        "2011": 2464,
+        "2012": 2290,
+        "2013": 2839,
+        "2014": 3815,
+        "2015": 6991,
+        "2016": 12683,
+        "2017": 8398,
+        "2018": 8146,
+        "2019": 6977,
+        "2020": 4348,
+        "2021": 3140,
+        "2022": 2596,
+        "2023": 2675,
+        "2024": 588
+      },
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/mechanics.stackexchange.com.users.projection.json",
+        "provenance": "evidence/provenance/mechanics.stackexchange.com.users.json",
+        "status": "parquet/_status/mechanics.stackexchange.com.users.json",
+        "writer": "evidence/receipts/mechanics.stackexchange.com.users.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:26:46Z",
+      "first_creation_utc": "2011-03-07T21:16:25Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T23:15:53Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 157,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 556154,
+      "parts": 14,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 20.358,
+      "projection_seconds": 1.387,
+      "rows": 59960,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "mechanics.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 2530016945,
+      "table": "users",
+      "tsv_bytes_recorded": 1146616,
+      "unique_ids_recorded": 59960,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:26:47Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 18.971,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 17101771,
+      "year_rows": {
+        "2011": 1219,
+        "2012": 1041,
+        "2013": 1347,
+        "2014": 1999,
+        "2015": 3569,
+        "2016": 6644,
+        "2017": 7546,
+        "2018": 8815,
+        "2019": 7735,
+        "2020": 5396,
+        "2021": 4451,
+        "2022": 4199,
+        "2023": 4804,
+        "2024": 1195
+      },
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/mechanics.stackexchange.com.votes.projection.json",
+        "provenance": "evidence/provenance/mechanics.stackexchange.com.votes.json",
+        "status": "parquet/_status/mechanics.stackexchange.com.votes.json",
+        "writer": "evidence/receipts/mechanics.stackexchange.com.votes.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:25:58Z",
+      "first_creation_utc": "2010-11-26T00:00:00Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T00:00:00Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 158,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 1288147,
+      "parts": 15,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 28.582,
+      "projection_seconds": 3.789,
+      "rows": 224945,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "vote_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "mechanics.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 28510747242,
+      "table": "votes",
+      "tsv_bytes_recorded": 4923219,
+      "unique_ids_recorded": 224945,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:25:59Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 24.793,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 20575504,
+      "year_rows": {
+        "2010": 2,
+        "2011": 6853,
+        "2012": 7454,
+        "2013": 8631,
+        "2014": 10219,
+        "2015": 23573,
+        "2016": 70320,
+        "2017": 26472,
+        "2018": 21230,
+        "2019": 16698,
+        "2020": 10697,
+        "2021": 8337,
+        "2022": 7362,
+        "2023": 5957,
+        "2024": 1140
+      },
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/outdoors.stackexchange.com.posts.projection.json",
+        "provenance": "evidence/provenance/outdoors.stackexchange.com.posts.json",
+        "status": "parquet/_status/outdoors.stackexchange.com.posts.json",
+        "writer": "evidence/receipts/outdoors.stackexchange.com.posts.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:33:49Z",
+      "first_creation_utc": "2010-08-26T14:44:39Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T02:38:41Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": 7321,
+      "observed_months": 148,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 279519,
+      "parts": 14,
+      "post_type_counts_grouped": {
+        "1": 6168,
+        "2": 15078,
+        "other": 1153
+      },
+      "post_type_counts_recorded": {
+        "1": 6168,
+        "2": 15078,
+        "4": 573,
+        "5": 573,
+        "6": 5,
+        "7": 2
+      },
+      "projection_plus_writer_seconds_derived": 20.393,
+      "projection_seconds": 1.658,
+      "rows": 22399,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "post_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "parent_id",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "outdoors.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 318224856,
+      "table": "posts",
+      "tsv_bytes_recorded": 570517,
+      "unique_ids_recorded": 22399,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:33:49Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 18.735,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 35199383,
+      "year_rows": {
+        "2010": 1,
+        "2012": 2302,
+        "2013": 1501,
+        "2014": 2161,
+        "2015": 2714,
+        "2016": 2911,
+        "2017": 2818,
+        "2018": 2859,
+        "2019": 1862,
+        "2020": 983,
+        "2021": 1037,
+        "2022": 589,
+        "2023": 564,
+        "2024": 97
+      },
+      "years": [
+        2010,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/outdoors.stackexchange.com.users.projection.json",
+        "provenance": "evidence/provenance/outdoors.stackexchange.com.users.json",
+        "status": "parquet/_status/outdoors.stackexchange.com.users.json",
+        "writer": "evidence/receipts/outdoors.stackexchange.com.users.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:34:08Z",
+      "first_creation_utc": "2012-01-24T19:08:00Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T18:53:09Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 147,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 196111,
+      "parts": 13,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 18.278,
+      "projection_seconds": 0.542,
+      "rows": 19991,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "outdoors.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 287915008,
+      "table": "users",
+      "tsv_bytes_recorded": 377324,
+      "unique_ids_recorded": 19991,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:34:08Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 17.736,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 7810053,
+      "year_rows": {
+        "2012": 919,
+        "2013": 738,
+        "2014": 1372,
+        "2015": 1830,
+        "2016": 2229,
+        "2017": 2489,
+        "2018": 2381,
+        "2019": 1968,
+        "2020": 1367,
+        "2021": 1693,
+        "2022": 1256,
+        "2023": 1448,
+        "2024": 301
+      },
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/outdoors.stackexchange.com.votes.projection.json",
+        "provenance": "evidence/provenance/outdoors.stackexchange.com.votes.json",
+        "status": "parquet/_status/outdoors.stackexchange.com.votes.json",
+        "writer": "evidence/receipts/outdoors.stackexchange.com.votes.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:33:27Z",
+      "first_creation_utc": "2012-01-24T00:00:00Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T00:00:00Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 147,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 1136207,
+      "parts": 13,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 27.677,
+      "projection_seconds": 3.956,
+      "rows": 198455,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "vote_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "outdoors.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 23161527538,
+      "table": "votes",
+      "tsv_bytes_recorded": 4326678,
+      "unique_ids_recorded": 198455,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:33:27Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 23.721,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 18075861,
+      "year_rows": {
+        "2012": 14767,
+        "2013": 8482,
+        "2014": 16770,
+        "2015": 21736,
+        "2016": 30697,
+        "2017": 32250,
+        "2018": 28983,
+        "2019": 18868,
+        "2020": 7457,
+        "2021": 9232,
+        "2022": 4427,
+        "2023": 3812,
+        "2024": 974
+      },
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/parenting.stackexchange.com.posts.projection.json",
+        "provenance": "evidence/provenance/parenting.stackexchange.com.posts.json",
+        "status": "parquet/_status/parenting.stackexchange.com.posts.json",
+        "writer": "evidence/receipts/parenting.stackexchange.com.posts.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:27:41Z",
+      "first_creation_utc": "2010-10-25T16:07:52Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-29T15:01:29Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": 7343,
+      "observed_months": 159,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 369763,
+      "parts": 15,
+      "post_type_counts_grouped": {
+        "1": 6872,
+        "2": 22601,
+        "other": 471
+      },
+      "post_type_counts_recorded": {
+        "1": 6872,
+        "2": 22601,
+        "3": 2,
+        "4": 228,
+        "5": 228,
+        "6": 11,
+        "7": 2
+      },
+      "projection_plus_writer_seconds_derived": 22.552,
+      "projection_seconds": 3.236,
+      "rows": 29944,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "post_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "parent_id",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "parenting.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 631663599,
+      "table": "posts",
+      "tsv_bytes_recorded": 775148,
+      "unique_ids_recorded": 29944,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:27:41Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 19.316,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 53860532,
+      "year_rows": {
+        "2010": 10,
+        "2011": 3560,
+        "2012": 2873,
+        "2013": 2389,
+        "2014": 3605,
+        "2015": 4161,
+        "2016": 2933,
+        "2017": 3391,
+        "2018": 2058,
+        "2019": 1292,
+        "2020": 1311,
+        "2021": 1000,
+        "2022": 658,
+        "2023": 560,
+        "2024": 143
+      },
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/parenting.stackexchange.com.users.projection.json",
+        "provenance": "evidence/provenance/parenting.stackexchange.com.users.json",
+        "status": "parquet/_status/parenting.stackexchange.com.users.json",
+        "writer": "evidence/receipts/parenting.stackexchange.com.users.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:28:02Z",
+      "first_creation_utc": "2011-03-29T19:59:18Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T14:50:42Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 157,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 309186,
+      "parts": 14,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 19.228,
+      "projection_seconds": 0.89,
+      "rows": 32434,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "parenting.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 805286020,
+      "table": "users",
+      "tsv_bytes_recorded": 616146,
+      "unique_ids_recorded": 32434,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:28:02Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 18.338,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 11900513,
+      "year_rows": {
+        "2011": 1847,
+        "2012": 1382,
+        "2013": 1407,
+        "2014": 2994,
+        "2015": 4280,
+        "2016": 3438,
+        "2017": 4622,
+        "2018": 2942,
+        "2019": 2047,
+        "2020": 2072,
+        "2021": 1961,
+        "2022": 1575,
+        "2023": 1469,
+        "2024": 398
+      },
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/parenting.stackexchange.com.votes.projection.json",
+        "provenance": "evidence/provenance/parenting.stackexchange.com.votes.json",
+        "status": "parquet/_status/parenting.stackexchange.com.votes.json",
+        "writer": "evidence/receipts/parenting.stackexchange.com.votes.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:27:17Z",
+      "first_creation_utc": "2010-10-25T00:00:00Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T00:00:00Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 162,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 1307941,
+      "parts": 15,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 29.103,
+      "projection_seconds": 3.933,
+      "rows": 232367,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "vote_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "parenting.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 32655631815,
+      "table": "votes",
+      "tsv_bytes_recorded": 5088784,
+      "unique_ids_recorded": 232367,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:27:17Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 25.17,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 21229764,
+      "year_rows": {
+        "2010": 79,
+        "2011": 16624,
+        "2012": 14514,
+        "2013": 15758,
+        "2014": 22715,
+        "2015": 34240,
+        "2016": 23660,
+        "2017": 33996,
+        "2018": 22748,
+        "2019": 14575,
+        "2020": 11981,
+        "2021": 8603,
+        "2022": 6334,
+        "2023": 5237,
+        "2024": 1303
+      },
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/pets.stackexchange.com.posts.projection.json",
+        "provenance": "evidence/provenance/pets.stackexchange.com.posts.json",
+        "status": "parquet/_status/pets.stackexchange.com.posts.json",
+        "writer": "evidence/receipts/pets.stackexchange.com.posts.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:34:53Z",
+      "first_creation_utc": "2013-10-08T21:29:51Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T06:08:13Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": 8894,
+      "observed_months": 126,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 270019,
+      "parts": 12,
+      "post_type_counts_grouped": {
+        "1": 8360,
+        "2": 12440,
+        "other": 534
+      },
+      "post_type_counts_recorded": {
+        "1": 8360,
+        "2": 12440,
+        "4": 261,
+        "5": 261,
+        "6": 12
+      },
+      "projection_plus_writer_seconds_derived": 18.932,
+      "projection_seconds": 1.505,
+      "rows": 21334,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "post_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "parent_id",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "pets.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 375157868,
+      "table": "posts",
+      "tsv_bytes_recorded": 543342,
+      "unique_ids_recorded": 21334,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:34:53Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 17.427,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 32490570,
+      "year_rows": {
+        "2013": 1706,
+        "2014": 2930,
+        "2015": 2365,
+        "2016": 2246,
+        "2017": 2660,
+        "2018": 2437,
+        "2019": 1841,
+        "2020": 2132,
+        "2021": 1435,
+        "2022": 764,
+        "2023": 690,
+        "2024": 128
+      },
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/pets.stackexchange.com.users.projection.json",
+        "provenance": "evidence/provenance/pets.stackexchange.com.users.json",
+        "status": "parquet/_status/pets.stackexchange.com.users.json",
+        "writer": "evidence/receipts/pets.stackexchange.com.users.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:35:13Z",
+      "first_creation_utc": "2013-10-08T21:04:02Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T17:50:14Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 126,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 200181,
+      "parts": 12,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 17.865,
+      "projection_seconds": 0.506,
+      "rows": 20593,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "pets.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 297828941,
+      "table": "users",
+      "tsv_bytes_recorded": 389361,
+      "unique_ids_recorded": 20593,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:35:13Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 17.359,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 7067667,
+      "year_rows": {
+        "2013": 511,
+        "2014": 1533,
+        "2015": 1437,
+        "2016": 1663,
+        "2017": 2472,
+        "2018": 2594,
+        "2019": 2104,
+        "2020": 2400,
+        "2021": 2243,
+        "2022": 1607,
+        "2023": 1600,
+        "2024": 429
+      },
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/pets.stackexchange.com.votes.projection.json",
+        "provenance": "evidence/provenance/pets.stackexchange.com.votes.json",
+        "status": "parquet/_status/pets.stackexchange.com.votes.json",
+        "writer": "evidence/receipts/pets.stackexchange.com.votes.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:34:33Z",
+      "first_creation_utc": "2013-10-08T00:00:00Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T00:00:00Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 126,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 647412,
+      "parts": 12,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 21.458,
+      "projection_seconds": 1.791,
+      "rows": 108883,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "vote_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "pets.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 7012319573,
+      "table": "votes",
+      "tsv_bytes_recorded": 2343134,
+      "unique_ids_recorded": 108883,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:34:33Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 19.667,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 9881002,
+      "year_rows": {
+        "2013": 10926,
+        "2014": 17193,
+        "2015": 9237,
+        "2016": 6961,
+        "2017": 10165,
+        "2018": 12101,
+        "2019": 8190,
+        "2020": 17228,
+        "2021": 10399,
+        "2022": 3381,
+        "2023": 2492,
+        "2024": 610
+      },
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/physics.stackexchange.com.posts.projection.json",
+        "provenance": "evidence/provenance/physics.stackexchange.com.posts.json",
+        "status": "parquet/_status/physics.stackexchange.com.posts.json",
+        "writer": "evidence/receipts/physics.stackexchange.com.posts.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:00:21Z",
+      "first_creation_utc": "2010-08-24T08:21:23Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T23:07:31Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": 235770,
+      "observed_months": 163,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 6863644,
+      "parts": 15,
+      "post_type_counts_grouped": {
+        "1": 234152,
+        "2": 341531,
+        "other": 1618
+      },
+      "post_type_counts_recorded": {
+        "1": 234152,
+        "2": 341531,
+        "3": 2,
+        "4": 788,
+        "5": 788,
+        "6": 34,
+        "7": 6
+      },
+      "projection_plus_writer_seconds_derived": 92.52,
+      "projection_seconds": 52.322,
+      "rows": 577301,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "post_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "parent_id",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "physics.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 233759638598,
+      "table": "posts",
+      "tsv_bytes_recorded": 15790210,
+      "unique_ids_recorded": 577301,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:00:21Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 40.198,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 1026503217,
+      "year_rows": {
+        "2010": 2208,
+        "2011": 16415,
+        "2012": 20547,
+        "2013": 30951,
+        "2014": 44680,
+        "2015": 48806,
+        "2016": 53116,
+        "2017": 50532,
+        "2018": 50202,
+        "2019": 51350,
+        "2020": 60015,
+        "2021": 57587,
+        "2022": 43637,
+        "2023": 37987,
+        "2024": 9268
+      },
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/physics.stackexchange.com.users.projection.json",
+        "provenance": "evidence/provenance/physics.stackexchange.com.users.json",
+        "status": "parquet/_status/physics.stackexchange.com.users.json",
+        "writer": "evidence/receipts/physics.stackexchange.com.users.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:00:57Z",
+      "first_creation_utc": "2010-11-01T17:53:28Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T23:47:38Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 161,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 2875664,
+      "parts": 15,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 33.807,
+      "projection_seconds": 7.252,
+      "rows": 319435,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "physics.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 69445015438,
+      "table": "users",
+      "tsv_bytes_recorded": 6404942,
+      "unique_ids_recorded": 319435,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:00:57Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 26.555,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 85479954,
+      "year_rows": {
+        "2010": 794,
+        "2011": 4433,
+        "2012": 6548,
+        "2013": 11542,
+        "2014": 17193,
+        "2015": 19435,
+        "2016": 25235,
+        "2017": 35239,
+        "2018": 34477,
+        "2019": 29281,
+        "2020": 31796,
+        "2021": 33107,
+        "2022": 29833,
+        "2023": 32806,
+        "2024": 7716
+      },
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/physics.stackexchange.com.votes.projection.json",
+        "provenance": "evidence/provenance/physics.stackexchange.com.votes.json",
+        "status": "parquet/_status/physics.stackexchange.com.votes.json",
+        "writer": "evidence/receipts/physics.stackexchange.com.votes.writer.json"
+      },
+      "finished_at_utc": "2026-11-29T23:58:47Z",
+      "first_creation_utc": "2010-08-24T00:00:00Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T00:00:00Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 163,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 13201232,
+      "parts": 15,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 165.15,
+      "projection_seconds": 52.546,
+      "rows": 2357504,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "vote_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "physics.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 3487114404799,
+      "table": "votes",
+      "tsv_bytes_recorded": 54094943,
+      "unique_ids_recorded": 2357504,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-29T23:58:47Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 112.604,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 220547974,
+      "year_rows": {
+        "2010": 7817,
+        "2011": 68281,
+        "2012": 74264,
+        "2013": 136349,
+        "2014": 182534,
+        "2015": 188220,
+        "2016": 233552,
+        "2017": 222038,
+        "2018": 215068,
+        "2019": 199391,
+        "2020": 229670,
+        "2021": 232061,
+        "2022": 170330,
+        "2023": 160643,
+        "2024": 37286
+      },
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/pt.stackoverflow.com.posts.projection.json",
+        "provenance": "evidence/provenance/pt.stackoverflow.com.posts.json",
+        "status": "parquet/_status/pt.stackoverflow.com.posts.json",
+        "writer": "evidence/receipts/pt.stackoverflow.com.posts.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:06:46Z",
+      "first_creation_utc": "2013-12-11T15:51:07Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T22:44:20Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": 158043,
+      "observed_months": 124,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 4116864,
+      "parts": 12,
+      "post_type_counts_grouped": {
+        "1": 153504,
+        "2": 192249,
+        "other": 4539
+      },
+      "post_type_counts_recorded": {
+        "1": 153504,
+        "2": 192249,
+        "4": 2240,
+        "5": 2240,
+        "6": 55,
+        "7": 4
+      },
+      "projection_plus_writer_seconds_derived": 69.107,
+      "projection_seconds": 39.412,
+      "rows": 350292,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "post_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "parent_id",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "pt.stackoverflow.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 86078088473,
+      "table": "posts",
+      "tsv_bytes_recorded": 9468810,
+      "unique_ids_recorded": 350292,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:06:47Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 29.695,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 797175036,
+      "year_rows": {
+        "2013": 1431,
+        "2014": 33512,
+        "2015": 47545,
+        "2016": 50420,
+        "2017": 65898,
+        "2018": 56742,
+        "2019": 42368,
+        "2020": 24801,
+        "2021": 14969,
+        "2022": 8598,
+        "2023": 3480,
+        "2024": 528
+      },
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/pt.stackoverflow.com.users.projection.json",
+        "provenance": "evidence/provenance/pt.stackoverflow.com.users.json",
+        "status": "parquet/_status/pt.stackoverflow.com.users.json",
+        "writer": "evidence/receipts/pt.stackoverflow.com.users.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:07:20Z",
+      "first_creation_utc": "2013-11-18T22:54:05Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T23:27:54Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 125,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 2674419,
+      "parts": 12,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 32.58,
+      "projection_seconds": 7.825,
+      "rows": 301459,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "pt.stackoverflow.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 55712071644,
+      "table": "users",
+      "tsv_bytes_recorded": 6021933,
+      "unique_ids_recorded": 301459,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:07:20Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 24.755,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 74462546,
+      "year_rows": {
+        "2013": 628,
+        "2014": 10266,
+        "2015": 10339,
+        "2016": 16551,
+        "2017": 34574,
+        "2018": 32326,
+        "2019": 35602,
+        "2020": 40629,
+        "2021": 45759,
+        "2022": 45054,
+        "2023": 24837,
+        "2024": 4894
+      },
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/pt.stackoverflow.com.votes.projection.json",
+        "provenance": "evidence/provenance/pt.stackoverflow.com.votes.json",
+        "status": "parquet/_status/pt.stackoverflow.com.votes.json",
+        "writer": "evidence/receipts/pt.stackoverflow.com.votes.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:05:36Z",
+      "first_creation_utc": "2013-11-19T00:00:00Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T00:00:00Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 125,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 7523550,
+      "parts": 12,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 89.237,
+      "projection_seconds": 22.357,
+      "rows": 1345129,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "vote_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "pt.stackoverflow.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 1057930127196,
+      "table": "votes",
+      "tsv_bytes_recorded": 30516310,
+      "unique_ids_recorded": 1345129,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:05:36Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 66.88,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 125359722,
+      "year_rows": {
+        "2013": 4336,
+        "2014": 111173,
+        "2015": 148306,
+        "2016": 163036,
+        "2017": 196671,
+        "2018": 168946,
+        "2019": 156769,
+        "2020": 127846,
+        "2021": 115013,
+        "2022": 93402,
+        "2023": 50824,
+        "2024": 8807
+      },
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/scifi.stackexchange.com.posts.projection.json",
+        "provenance": "evidence/provenance/scifi.stackexchange.com.posts.json",
+        "status": "parquet/_status/scifi.stackexchange.com.posts.json",
+        "writer": "evidence/receipts/scifi.stackexchange.com.posts.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:10:48Z",
+      "first_creation_utc": "2011-01-11T20:45:08Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T22:38:54Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": 83957,
+      "observed_months": 159,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 2607594,
+      "parts": 14,
+      "post_type_counts_grouped": {
+        "1": 75252,
+        "2": 131903,
+        "other": 8705
+      },
+      "post_type_counts_recorded": {
+        "1": 75252,
+        "2": 131903,
+        "3": 4,
+        "4": 4324,
+        "5": 4324,
+        "6": 49,
+        "7": 4
+      },
+      "projection_plus_writer_seconds_derived": 43.582,
+      "projection_seconds": 18.579,
+      "rows": 215860,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "post_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "parent_id",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "scifi.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 30790948500,
+      "table": "posts",
+      "tsv_bytes_recorded": 5824316,
+      "unique_ids_recorded": 215860,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:10:48Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 25.003,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 362583198,
+      "year_rows": {
+        "2011": 6679,
+        "2012": 16873,
+        "2013": 12708,
+        "2014": 20652,
+        "2015": 26862,
+        "2016": 27989,
+        "2017": 23421,
+        "2018": 19136,
+        "2019": 16826,
+        "2020": 12547,
+        "2021": 11724,
+        "2022": 9910,
+        "2023": 8372,
+        "2024": 2161
+      },
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/scifi.stackexchange.com.users.projection.json",
+        "provenance": "evidence/provenance/scifi.stackexchange.com.users.json",
+        "status": "parquet/_status/scifi.stackexchange.com.users.json",
+        "writer": "evidence/receipts/scifi.stackexchange.com.users.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:11:14Z",
+      "first_creation_utc": "2011-01-11T19:19:36Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T21:09:36Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 159,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 1236325,
+      "parts": 14,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 24.171,
+      "projection_seconds": 3.346,
+      "rows": 136217,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "scifi.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 12577287335,
+      "table": "users",
+      "tsv_bytes_recorded": 2675673,
+      "unique_ids_recorded": 136217,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:11:14Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 20.825,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 41237109,
+      "year_rows": {
+        "2011": 3521,
+        "2012": 5333,
+        "2013": 6121,
+        "2014": 10753,
+        "2015": 12245,
+        "2016": 13180,
+        "2017": 15695,
+        "2018": 13972,
+        "2019": 12385,
+        "2020": 10536,
+        "2021": 9527,
+        "2022": 11604,
+        "2023": 9099,
+        "2024": 2246
+      },
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/scifi.stackexchange.com.votes.projection.json",
+        "provenance": "evidence/provenance/scifi.stackexchange.com.votes.json",
+        "status": "parquet/_status/scifi.stackexchange.com.votes.json",
+        "writer": "evidence/receipts/scifi.stackexchange.com.votes.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:10:03Z",
+      "first_creation_utc": "2011-01-11T00:00:00Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T00:00:00Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 159,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 13692897,
+      "parts": 14,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 159.598,
+      "projection_seconds": 42.367,
+      "rows": 2527338,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "vote_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "scifi.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 3497548206817,
+      "table": "votes",
+      "tsv_bytes_recorded": 57830708,
+      "unique_ids_recorded": 2527338,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:10:03Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 117.231,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 235592122,
+      "year_rows": {
+        "2011": 59935,
+        "2012": 138099,
+        "2013": 104880,
+        "2014": 212558,
+        "2015": 292242,
+        "2016": 332892,
+        "2017": 338717,
+        "2018": 256313,
+        "2019": 229513,
+        "2020": 153413,
+        "2021": 154986,
+        "2022": 122941,
+        "2023": 104648,
+        "2024": 26201
+      },
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/security.stackexchange.com.posts.projection.json",
+        "provenance": "evidence/provenance/security.stackexchange.com.posts.json",
+        "status": "parquet/_status/security.stackexchange.com.posts.json",
+        "writer": "evidence/receipts/security.stackexchange.com.posts.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:13:23Z",
+      "first_creation_utc": "2010-05-12T14:07:44Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T23:32:35Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": 70753,
+      "observed_months": 164,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 2256554,
+      "parts": 15,
+      "post_type_counts_grouped": {
+        "1": 68722,
+        "2": 118361,
+        "other": 2031
+      },
+      "post_type_counts_recorded": {
+        "1": 68722,
+        "2": 118361,
+        "4": 999,
+        "5": 999,
+        "6": 29,
+        "7": 4
+      },
+      "projection_plus_writer_seconds_derived": 39.918,
+      "projection_seconds": 15.327,
+      "rows": 189114,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "post_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "parent_id",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "security.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 24943031236,
+      "table": "posts",
+      "tsv_bytes_recorded": 5104377,
+      "unique_ids_recorded": 189114,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:13:23Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 24.591,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 310161822,
+      "year_rows": {
+        "2010": 1326,
+        "2011": 8034,
+        "2012": 12994,
+        "2013": 15952,
+        "2014": 19757,
+        "2015": 21947,
+        "2016": 25574,
+        "2017": 20094,
+        "2018": 17440,
+        "2019": 14455,
+        "2020": 11896,
+        "2021": 8434,
+        "2022": 5971,
+        "2023": 4369,
+        "2024": 871
+      },
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/security.stackexchange.com.users.projection.json",
+        "provenance": "evidence/provenance/security.stackexchange.com.users.json",
+        "status": "parquet/_status/security.stackexchange.com.users.json",
+        "writer": "evidence/receipts/security.stackexchange.com.users.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:13:56Z",
+      "first_creation_utc": "2010-11-11T17:29:16Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T23:59:14Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 161,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 2279829,
+      "parts": 15,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 31.347,
+      "projection_seconds": 6.467,
+      "rows": 253806,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "security.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 40940687599,
+      "table": "users",
+      "tsv_bytes_recorded": 5057517,
+      "unique_ids_recorded": 253806,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:13:56Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 24.88,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 80857814,
+      "year_rows": {
+        "2010": 725,
+        "2011": 5105,
+        "2012": 9507,
+        "2013": 13141,
+        "2014": 19189,
+        "2015": 21627,
+        "2016": 28451,
+        "2017": 29538,
+        "2018": 26805,
+        "2019": 25975,
+        "2020": 21652,
+        "2021": 18595,
+        "2022": 14967,
+        "2023": 15279,
+        "2024": 3250
+      },
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/security.stackexchange.com.votes.projection.json",
+        "provenance": "evidence/provenance/security.stackexchange.com.votes.json",
+        "status": "parquet/_status/security.stackexchange.com.votes.json",
+        "writer": "evidence/receipts/security.stackexchange.com.votes.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:12:42Z",
+      "first_creation_utc": "2010-05-13T00:00:00Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T00:00:00Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 165,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 6919788,
+      "parts": 15,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 86.135,
+      "projection_seconds": 21.997,
+      "rows": 1266882,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "vote_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "security.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 949479555650,
+      "table": "votes",
+      "tsv_bytes_recorded": 28578598,
+      "unique_ids_recorded": 1266882,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:12:42Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 64.138,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 117553563,
+      "year_rows": {
+        "2010": 4117,
+        "2011": 44368,
+        "2012": 65057,
+        "2013": 95499,
+        "2014": 113806,
+        "2015": 148008,
+        "2016": 197659,
+        "2017": 138852,
+        "2018": 139367,
+        "2019": 116663,
+        "2020": 76590,
+        "2021": 56063,
+        "2022": 38438,
+        "2023": 26677,
+        "2024": 5718
+      },
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/unix.stackexchange.com.posts.projection.json",
+        "provenance": "evidence/provenance/unix.stackexchange.com.posts.json",
+        "status": "parquet/_status/unix.stackexchange.com.posts.json",
+        "writer": "evidence/receipts/unix.stackexchange.com.posts.writer.json"
+      },
+      "finished_at_utc": "2026-11-29T17:01:55Z",
+      "first_creation_utc": "2008-08-27T14:42:40Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T23:04:56Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": 242213,
+      "observed_months": 185,
+      "origin": "previous_verified_run",
+      "parquet_bytes_actual": 7132024,
+      "parts": 17,
+      "post_type_counts_grouped": {
+        "1": 238249,
+        "2": 351325,
+        "other": 3964
+      },
+      "post_type_counts_recorded": {
+        "1": 238249,
+        "2": 351325,
+        "3": 12,
+        "4": 1963,
+        "5": 1963,
+        "6": 22,
+        "7": 4
+      },
+      "projection_plus_writer_seconds_derived": 80.7,
+      "projection_seconds": 38.223,
+      "rows": 593538,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "post_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "parent_id",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "unix.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 225628941905,
+      "table": "posts",
+      "tsv_bytes_recorded": 16214668,
+      "unique_ids_recorded": 593538,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-29T17:01:55Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 42.477,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 974593180,
+      "year_rows": {
+        "2008": 33,
+        "2009": 99,
+        "2010": 4993,
+        "2011": 20818,
+        "2012": 26887,
+        "2013": 38381,
+        "2014": 51623,
+        "2015": 59731,
+        "2016": 62158,
+        "2017": 59970,
+        "2018": 56897,
+        "2019": 50801,
+        "2020": 50470,
+        "2021": 41444,
+        "2022": 35218,
+        "2023": 28227,
+        "2024": 5788
+      },
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/unix.stackexchange.com.users.projection.json",
+        "provenance": "evidence/provenance/unix.stackexchange.com.users.json",
+        "status": "parquet/_status/unix.stackexchange.com.users.json",
+        "writer": "evidence/receipts/unix.stackexchange.com.users.writer.json"
+      },
+      "finished_at_utc": "2026-11-29T17:02:44Z",
+      "first_creation_utc": "2010-08-10T15:50:26Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T23:51:49Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 164,
+      "origin": "previous_verified_run",
+      "parquet_bytes_actual": 4926461,
+      "parts": 15,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 47.448,
+      "projection_seconds": 13.107,
+      "rows": 552402,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "unix.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 172443209545,
+      "table": "users",
+      "tsv_bytes_recorded": 11095405,
+      "unique_ids_recorded": 552402,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-29T17:02:44Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 34.341,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 162835053,
+      "year_rows": {
+        "2010": 2415,
+        "2011": 8951,
+        "2012": 13595,
+        "2013": 21610,
+        "2014": 32133,
+        "2015": 42934,
+        "2016": 52459,
+        "2017": 57081,
+        "2018": 58070,
+        "2019": 56374,
+        "2020": 58728,
+        "2021": 53681,
+        "2022": 45904,
+        "2023": 40081,
+        "2024": 8386
+      },
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/unix.stackexchange.com.votes.projection.json",
+        "provenance": "evidence/provenance/unix.stackexchange.com.votes.json",
+        "status": "parquet/_status/unix.stackexchange.com.votes.json",
+        "writer": "evidence/receipts/unix.stackexchange.com.votes.writer.json"
+      },
+      "finished_at_utc": "2026-11-29T17:00:33Z",
+      "first_creation_utc": "2008-08-28T00:00:00Z",
+      "group": "A",
+      "last_creation_utc": "2024-03-31T00:00:00Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 188,
+      "origin": "previous_verified_run",
+      "parquet_bytes_actual": 18669071,
+      "parts": 17,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 205.343,
+      "projection_seconds": 53.585,
+      "rows": 3153646,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "vote_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "unix.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 5792230588365,
+      "table": "votes",
+      "tsv_bytes_recorded": 72533620,
+      "unique_ids_recorded": 3153646,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-29T17:00:33Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 151.758,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 294651996,
+      "year_rows": {
+        "2008": 80,
+        "2009": 251,
+        "2010": 16739,
+        "2011": 72183,
+        "2012": 100181,
+        "2013": 143407,
+        "2014": 206040,
+        "2015": 255981,
+        "2016": 302114,
+        "2017": 325059,
+        "2018": 342015,
+        "2019": 323263,
+        "2020": 318034,
+        "2021": 279357,
+        "2022": 234958,
+        "2023": 192906,
+        "2024": 41078
+      },
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/ux.stackexchange.com.posts.projection.json",
+        "provenance": "evidence/provenance/ux.stackexchange.com.posts.json",
+        "status": "parquet/_status/ux.stackexchange.com.posts.json",
+        "writer": "evidence/receipts/ux.stackexchange.com.posts.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:23:39Z",
+      "first_creation_utc": "2008-09-22T12:07:14Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T14:49:45Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": 34115,
+      "observed_months": 178,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 1408902,
+      "parts": 17,
+      "post_type_counts_grouped": {
+        "1": 32718,
+        "2": 84000,
+        "other": 1397
+      },
+      "post_type_counts_recorded": {
+        "1": 32718,
+        "2": 84000,
+        "3": 8,
+        "4": 681,
+        "5": 681,
+        "6": 22,
+        "7": 5
+      },
+      "projection_plus_writer_seconds_derived": 31.385,
+      "projection_seconds": 8.51,
+      "rows": 118115,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "post_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "parent_id",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "ux.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 8582383603,
+      "table": "posts",
+      "tsv_bytes_recorded": 3154736,
+      "unique_ids_recorded": 118115,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:23:39Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 22.875,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 164522780,
+      "year_rows": {
+        "2008": 30,
+        "2009": 277,
+        "2010": 3681,
+        "2011": 10230,
+        "2012": 13014,
+        "2013": 14526,
+        "2014": 15199,
+        "2015": 13928,
+        "2016": 12117,
+        "2017": 9550,
+        "2018": 6630,
+        "2019": 5618,
+        "2020": 4385,
+        "2021": 3037,
+        "2022": 2722,
+        "2023": 2596,
+        "2024": 575
+      },
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/ux.stackexchange.com.users.projection.json",
+        "provenance": "evidence/provenance/ux.stackexchange.com.users.json",
+        "status": "parquet/_status/ux.stackexchange.com.users.json",
+        "writer": "evidence/receipts/ux.stackexchange.com.users.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:24:05Z",
+      "first_creation_utc": "2010-08-09T16:53:56Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T20:11:46Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 164,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 1236291,
+      "parts": 15,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 25.561,
+      "projection_seconds": 3.498,
+      "rows": 136278,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "ux.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 12312684240,
+      "table": "users",
+      "tsv_bytes_recorded": 2673767,
+      "unique_ids_recorded": 136278,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:24:05Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 22.063,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 47761922,
+      "year_rows": {
+        "2010": 2128,
+        "2011": 6306,
+        "2012": 8878,
+        "2013": 10809,
+        "2014": 14778,
+        "2015": 12130,
+        "2016": 13067,
+        "2017": 13876,
+        "2018": 11108,
+        "2019": 9749,
+        "2020": 8504,
+        "2021": 7257,
+        "2022": 9088,
+        "2023": 6832,
+        "2024": 1768
+      },
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/ux.stackexchange.com.votes.projection.json",
+        "provenance": "evidence/provenance/ux.stackexchange.com.votes.json",
+        "status": "parquet/_status/ux.stackexchange.com.votes.json",
+        "writer": "evidence/receipts/ux.stackexchange.com.votes.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:23:06Z",
+      "first_creation_utc": "2008-09-22T00:00:00Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T00:00:00Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 186,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 3242338,
+      "parts": 17,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 48.27,
+      "projection_seconds": 9.873,
+      "rows": 585400,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "vote_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "ux.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 201171543969,
+      "table": "votes",
+      "tsv_bytes_recorded": 12929987,
+      "unique_ids_recorded": 585400,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:23:06Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 38.397,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 53867300,
+      "year_rows": {
+        "2008": 102,
+        "2009": 1677,
+        "2010": 13927,
+        "2011": 43004,
+        "2012": 62740,
+        "2013": 76337,
+        "2014": 75527,
+        "2015": 72917,
+        "2016": 61512,
+        "2017": 53176,
+        "2018": 32908,
+        "2019": 30823,
+        "2020": 22125,
+        "2021": 15721,
+        "2022": 9969,
+        "2023": 9465,
+        "2024": 3470
+      },
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/woodworking.stackexchange.com.posts.projection.json",
+        "provenance": "evidence/provenance/woodworking.stackexchange.com.posts.json",
+        "status": "parquet/_status/woodworking.stackexchange.com.posts.json",
+        "writer": "evidence/receipts/woodworking.stackexchange.com.posts.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:36:49Z",
+      "first_creation_utc": "2015-03-17T15:21:33Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-30T21:52:55Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": 4407,
+      "observed_months": 109,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 152599,
+      "parts": 10,
+      "post_type_counts_grouped": {
+        "1": 4134,
+        "2": 7409,
+        "other": 273
+      },
+      "post_type_counts_recorded": {
+        "1": 4134,
+        "2": 7409,
+        "4": 136,
+        "5": 136,
+        "6": 1
+      },
+      "projection_plus_writer_seconds_derived": 16.735,
+      "projection_seconds": 0.889,
+      "rows": 11816,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "post_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "parent_id",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "woodworking.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 81533769,
+      "table": "posts",
+      "tsv_bytes_recorded": 292458,
+      "unique_ids_recorded": 11816,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:36:49Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 15.846,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 18638625,
+      "year_rows": {
+        "2015": 2983,
+        "2016": 1943,
+        "2017": 1439,
+        "2018": 1184,
+        "2019": 953,
+        "2020": 996,
+        "2021": 838,
+        "2022": 797,
+        "2023": 536,
+        "2024": 147
+      },
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/woodworking.stackexchange.com.users.projection.json",
+        "provenance": "evidence/provenance/woodworking.stackexchange.com.users.json",
+        "status": "parquet/_status/woodworking.stackexchange.com.users.json",
+        "writer": "evidence/receipts/woodworking.stackexchange.com.users.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:37:08Z",
+      "first_creation_utc": "2015-03-16T22:02:56Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T17:49:53Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 109,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 128636,
+      "parts": 10,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 16.018,
+      "projection_seconds": 0.341,
+      "rows": 12897,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "woodworking.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 95406924,
+      "table": "users",
+      "tsv_bytes_recorded": 238546,
+      "unique_ids_recorded": 12897,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:37:08Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 15.677,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 4475830,
+      "year_rows": {
+        "2015": 1502,
+        "2016": 1316,
+        "2017": 1411,
+        "2018": 1291,
+        "2019": 1131,
+        "2020": 1536,
+        "2021": 1792,
+        "2022": 1365,
+        "2023": 1253,
+        "2024": 300
+      },
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/woodworking.stackexchange.com.votes.projection.json",
+        "provenance": "evidence/provenance/woodworking.stackexchange.com.votes.json",
+        "status": "parquet/_status/woodworking.stackexchange.com.votes.json",
+        "writer": "evidence/receipts/woodworking.stackexchange.com.votes.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:36:32Z",
+      "first_creation_utc": "2015-03-17T00:00:00Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T00:00:00Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 109,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 307638,
+      "parts": 10,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 17.845,
+      "projection_seconds": 0.801,
+      "rows": 50171,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "vote_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "woodworking.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 1473153205,
+      "table": "votes",
+      "tsv_bytes_recorded": 1057538,
+      "unique_ids_recorded": 50171,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:36:32Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 17.044,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 4509393,
+      "year_rows": {
+        "2015": 16293,
+        "2016": 8873,
+        "2017": 4487,
+        "2018": 4814,
+        "2019": 3511,
+        "2020": 2903,
+        "2021": 3699,
+        "2022": 3112,
+        "2023": 2010,
+        "2024": 469
+      },
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/workplace.stackexchange.com.posts.projection.json",
+        "provenance": "evidence/provenance/workplace.stackexchange.com.posts.json",
+        "status": "parquet/_status/workplace.stackexchange.com.posts.json",
+        "writer": "evidence/receipts/workplace.stackexchange.com.posts.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:21:49Z",
+      "first_creation_utc": "2012-03-07T16:22:42Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T21:03:27Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": 32705,
+      "observed_months": 145,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 1664425,
+      "parts": 13,
+      "post_type_counts_grouped": {
+        "1": 32002,
+        "2": 110893,
+        "other": 703
+      },
+      "post_type_counts_recorded": {
+        "1": 32002,
+        "2": 110893,
+        "4": 325,
+        "5": 325,
+        "6": 48,
+        "7": 5
+      },
+      "projection_plus_writer_seconds_derived": 33.041,
+      "projection_seconds": 11.662,
+      "rows": 143598,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "post_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "parent_id",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "workplace.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 14611321739,
+      "table": "posts",
+      "tsv_bytes_recorded": 3930142,
+      "unique_ids_recorded": 143598,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:21:49Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 21.379,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 233524738,
+      "year_rows": {
+        "2012": 5426,
+        "2013": 6555,
+        "2014": 12913,
+        "2015": 14399,
+        "2016": 16036,
+        "2017": 17047,
+        "2018": 16627,
+        "2019": 20284,
+        "2020": 12344,
+        "2021": 9483,
+        "2022": 6580,
+        "2023": 4895,
+        "2024": 1009
+      },
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/workplace.stackexchange.com.users.projection.json",
+        "provenance": "evidence/provenance/workplace.stackexchange.com.users.json",
+        "status": "parquet/_status/workplace.stackexchange.com.users.json",
+        "writer": "evidence/receipts/workplace.stackexchange.com.users.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:22:15Z",
+      "first_creation_utc": "2012-04-10T18:52:06Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T19:11:53Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 144,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 970011,
+      "parts": 13,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 23.733,
+      "projection_seconds": 4.506,
+      "rows": 106548,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "workplace.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 8179288620,
+      "table": "users",
+      "tsv_bytes_recorded": 2076586,
+      "unique_ids_recorded": 106548,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:22:15Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 19.227,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 37230196,
+      "year_rows": {
+        "2012": 4298,
+        "2013": 4904,
+        "2014": 10092,
+        "2015": 8995,
+        "2016": 11554,
+        "2017": 15488,
+        "2018": 12331,
+        "2019": 12800,
+        "2020": 8020,
+        "2021": 6327,
+        "2022": 5921,
+        "2023": 4647,
+        "2024": 1171
+      },
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "duplicate_ids_recorded": 0,
+      "evidence_paths": {
+        "projection": "evidence/receipts/workplace.stackexchange.com.votes.projection.json",
+        "provenance": "evidence/provenance/workplace.stackexchange.com.votes.json",
+        "status": "parquet/_status/workplace.stackexchange.com.votes.json",
+        "writer": "evidence/receipts/workplace.stackexchange.com.votes.writer.json"
+      },
+      "finished_at_utc": "2026-11-30T00:21:15Z",
+      "first_creation_utc": "2012-03-07T00:00:00Z",
+      "group": "B",
+      "last_creation_utc": "2024-03-31T00:00:00Z",
+      "logical_comparison_recorded": "exact_TSV_to_Parquet_rows",
+      "null_parent_id_recorded": null,
+      "observed_months": 145,
+      "origin": "this_batch",
+      "parquet_bytes_actual": 9907697,
+      "parts": 13,
+      "post_type_counts_grouped": null,
+      "post_type_counts_recorded": null,
+      "projection_plus_writer_seconds_derived": 125.742,
+      "projection_seconds": 34.256,
+      "rows": 2010225,
+      "schema_recorded": [
+        [
+          "id",
+          "INT64"
+        ],
+        [
+          "vote_type_id",
+          "INT32"
+        ],
+        [
+          "creation_date",
+          "INT64"
+        ],
+        [
+          "month",
+          "INT32"
+        ]
+      ],
+      "site": "workplace.stackexchange.com",
+      "spark_version_recorded": "1.3.0",
+      "sum_id_recorded": 2219183600827,
+      "table": "votes",
+      "tsv_bytes_recorded": 45759775,
+      "unique_ids_recorded": 2010225,
+      "unit_supervisor_seconds": "NOT_INCLUDED_PER_UNIT_IN_DATA_ARCHIVE",
+      "verified_at_utc": "2026-11-30T00:21:15Z",
+      "worker_python_recorded": {
+        "python": "/usr/local/bin/python2.7",
+        "version": [
+          2,
+          7,
+          8
+        ]
+      },
+      "writer_invocation_seconds": 91.486,
+      "writer_is_existing_commit_reverification": false,
+      "xml_bytes_recorded": 187014366,
+      "year_rows": {
+        "2012": 47611,
+        "2013": 63006,
+        "2014": 127836,
+        "2015": 149381,
+        "2016": 215054,
+        "2017": 276552,
+        "2018": 271657,
+        "2019": 348249,
+        "2020": 187292,
+        "2021": 143035,
+        "2022": 97660,
+        "2023": 70630,
+        "2024": 12262
+      },
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    }
+  ]
+}
