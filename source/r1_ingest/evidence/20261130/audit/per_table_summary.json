@@ -1,0 +1,67 @@
+{
+  "all_24_totals": {
+    "parquet_bytes_recorded": 169338255,
+    "parquet_files": 959,
+    "rows": 24897500,
+    "tsv_bytes_recorded": 570141993,
+    "xml_bytes_recorded": 8536621364
+  },
+  "scope": "READ_ONLY_ARCHIVE_INTEGRITY_AND_SAVED_VM_EVIDENCE_AUDIT_NO_PARQUET_ROW_LOADING",
+  "tables": [
+    {
+      "duplicate_ids_recorded_total": 0,
+      "first_creation_utc": "2008-08-27T14:42:40Z",
+      "last_creation_utc": "2024-03-31T23:32:35Z",
+      "null_parent_id_recorded_total": 1296653,
+      "observed_calendar_month_count_union": 188,
+      "parquet_bytes_actual": 39575778,
+      "parts": 324,
+      "post_type_counts_grouped_total": {
+        "1": 1254700,
+        "2": 2007448,
+        "other": 41953
+      },
+      "projection_seconds_sum": 286.755,
+      "rows": 3304101,
+      "table": "posts",
+      "tsv_bytes_recorded": 89080511,
+      "units": 24,
+      "writer_invocation_seconds_sum": 539.897,
+      "xml_bytes_recorded": 5947587051
+    },
+    {
+      "duplicate_ids_recorded_total": 0,
+      "first_creation_utc": "2010-07-07T15:15:00Z",
+      "last_creation_utc": "2024-03-31T23:59:14Z",
+      "null_parent_id_recorded_total": null,
+      "observed_calendar_month_count_union": 165,
+      "parquet_bytes_actual": 25200108,
+      "parts": 312,
+      "post_type_counts_grouped_total": null,
+      "projection_seconds_sum": 71.371,
+      "rows": 2782659,
+      "table": "users",
+      "tsv_bytes_recorded": 55045472,
+      "units": 24,
+      "writer_invocation_seconds_sum": 487.757,
+      "xml_bytes_recorded": 841235162
+    },
+    {
+      "duplicate_ids_recorded_total": 0,
+      "first_creation_utc": "2008-08-28T00:00:00Z",
+      "last_creation_utc": "2024-03-31T00:00:00Z",
+      "null_parent_id_recorded_total": null,
+      "observed_calendar_month_count_union": 188,
+      "parquet_bytes_actual": 104562369,
+      "parts": 323,
+      "post_type_counts_grouped_total": null,
+      "projection_seconds_sum": 337.527,
+      "rows": 18810740,
+      "table": "votes",
+      "tsv_bytes_recorded": 426016010,
+      "units": 24,
+      "writer_invocation_seconds_sum": 1121.527,
+      "xml_bytes_recorded": 1747799151
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "client_date": "2026-11-30",
+  "client_timezone": "Asia/Seoul",
+  "course_vm_baseline": {
+    "configured_memory_gib": 6,
+    "cpu_count": 1,
+    "hadoop_client": "2.6.0 + CDH 5.4.3",
+    "java": "1.7.0_67",
+    "os": "CentOS 6.6",
+    "p7zip_installed": false,
+    "p7zip_plugins_installed": false,
+    "python_default": "2.6.6",
+    "python_for_project": "2.7.8",
+    "python_for_project_path": "/usr/local/bin/python2.7",
+    "source": "Earlier user-provided clean-image inventory",
+    "spark": "1.3.0 + CDH 5.4.3"
+  },
+  "crafts": {
+    "completed_units": 3,
+    "error": null,
+    "run_dir": "/home/training/r1_clean_runs/crafts_pilot_v2",
+    "scope": "User supplied completion status; detailed timing was not supplied",
+    "state": "COMPLETE",
+    "updated_at": "2026-11-29T16:38:23Z"
+  },
+  "format": "r1-user-supplied-progress-snapshot-v1",
+  "new_batch_execution": "NOT_YET_RUN_WHEN_RELEASE_PREPARED",
+  "r2_registration": "NOT_RUN_BY_THIS_RELEASE",
+  "source": "User pasted VM status and evidence output; not a fresh remote machine inspection",
+  "unix": {
+    "code_sha256": "0db0ab68cb6784393e4831a984ce3a2c79b41fa0308a7ceb78a630311beadb97",
+    "completed_units": 3,
+    "error": null,
+    "evidence_scope": "SAVED_RECEIPT_CONSISTENCY_ONLY_NO_CURRENT_HDFS_OR_XML_TSV_CONTENT_READ",
+    "finished_at": "2026-11-29T17:02:46Z",
+    "hdfs_run_root": "/user/training/r1_clean_20261129T165708Z_8889d24045",
+    "record_check": "PASS",
+    "resources": {
+      "observed_at_utc": "2026-11-29T23:20:31Z",
+      "run_filesystem_free_bytes": 8448098304,
+      "run_filesystem_total_bytes": 18443739136,
+      "swap_free_kib": 2047996,
+      "swap_total_kib": 2047996,
+      "swap_used_kib": 0
+    },
+    "run_dir": "/home/training/r1_clean_runs/unix_scale_v1",
+    "run_id": "20261129T165708Z_8889d24045",
+    "state": "COMPLETE",
+    "timing_scope": "Saved projection and last invocations; host extraction and prior failed attempts not reconstructed",
+    "totals": {
+      "parquet_bytes_recorded": 30727556,
+      "parquet_files": 49,
+      "projection_saved_seconds_sum": 104.915,
+      "reverified_writer_invocations": 0,
+      "rows": 4299586,
+      "supervisor_last_attempt_seconds": 338.265,
+      "tsv_bytes_recorded": 99843693,
+      "unit_last_attempt_seconds_sum": 338.213,
+      "writer_last_invocation_seconds_sum": 228.576,
+      "xml_bytes_recorded": 1432080229
+    },
+    "units": {
+      "posts": {
+        "parquet_bytes_recorded": 7132024,
+        "parquet_files": 17,
+        "projection_saved_seconds": 38.223,
+        "reverified_existing_commit": false,
+        "rows": 593538,
+        "tsv_bytes_recorded": 16214668,
+        "unit_last_attempt_seconds": 82.279,
+        "writer_last_invocation_seconds": 42.477,
+        "xml_bytes_recorded": 974593180,
+        "years": 17
+      },
+      "users": {
+        "parquet_bytes_recorded": 4926461,
+        "parquet_files": 15,
+        "projection_saved_seconds": 13.107,
+        "reverified_existing_commit": false,
+        "rows": 552402,
+        "tsv_bytes_recorded": 11095405,
+        "unit_last_attempt_seconds": 49.168,
+        "writer_last_invocation_seconds": 34.341,
+        "xml_bytes_recorded": 162835053,
+        "years": 15
+      },
+      "votes": {
+        "parquet_bytes_recorded": 18669071,
+        "parquet_files": 17,
+        "projection_saved_seconds": 53.585,
+        "reverified_existing_commit": false,
+        "rows": 3153646,
+        "tsv_bytes_recorded": 72533620,
+        "unit_last_attempt_seconds": 206.766,
+        "writer_last_invocation_seconds": 151.758,
+        "xml_bytes_recorded": 294651996,
+        "years": 17
+      }
+    }
+  }
+}

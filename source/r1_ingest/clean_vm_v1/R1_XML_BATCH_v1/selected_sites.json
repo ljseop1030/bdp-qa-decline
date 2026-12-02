@@ -1,0 +1,28 @@
+{
+  "sites": {
+    "unix.stackexchange.com": "A",
+    "codereview.stackexchange.com": "A",
+    "civicrm.stackexchange.com": "A",
+    "pt.stackoverflow.com": "A",
+    "elementaryos.stackexchange.com": "A",
+    "security.stackexchange.com": "A",
+    "japanese.stackexchange.com": "A",
+    "italian.stackexchange.com": "A",
+    "gaming.stackexchange.com": "A",
+    "cstheory.stackexchange.com": "A",
+    "physics.stackexchange.com": "A",
+    "scifi.stackexchange.com": "A",
+    "crafts.stackexchange.com": "B",
+    "diy.stackexchange.com": "B",
+    "fitness.stackexchange.com": "B",
+    "gardening.stackexchange.com": "B",
+    "interpersonal.stackexchange.com": "B",
+    "mechanics.stackexchange.com": "B",
+    "outdoors.stackexchange.com": "B",
+    "parenting.stackexchange.com": "B",
+    "pets.stackexchange.com": "B",
+    "ux.stackexchange.com": "B",
+    "woodworking.stackexchange.com": "B",
+    "workplace.stackexchange.com": "B"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "format": "r1-selected24-content-manifest-v1", 
+  "selection_sha256": "01b2deda003de7b4e4fa61f46349c73a1335b770cd1f47aac4a731f081297f24", 
+  "sources": {
+    "civicrm.stackexchange.com": {
+      "bytes": 25745967, 
+      "device": 18, 
+      "mtime": 1712877306.0, 
+      "path": "/mnt/hgfs/stackexchange_2024q1/civicrm.stackexchange.com.7z", 
+      "sha256": "943c8871dcb6b5c4218368fbff18ad6d058f71b038806e96de1508354fff8873"
+    }, 
+    "codereview.stackexchange.com": {
+      "bytes": 508596604, 
+      "device": 18, 
+      "mtime": 1712877339.0, 
+      "path": "/mnt/hgfs/stackexchange_2024q1/codereview.stackexchange.com.7z", 
+      "sha256": "8cbb9f7048d9622353541f83c6160a32472622af313e31dbf99f327457d81806"
+    }, 
+    "crafts.stackexchange.com": {
+      "bytes": 8667456, 
+      "device": 18, 
+      "mtime": 1712877383.0, 
+      "path": "/mnt/hgfs/stackexchange_2024q1/crafts.stackexchange.com.7z", 
+      "sha256": "556905e9020bc344be21c0a78b91d65d34a19a7875db3d8a8cba66c92d271aa2"
+    }, 
+    "cstheory.stackexchange.com": {
+      "bytes": 44836938, 
+      "device": 18, 
+      "mtime": 1712877420.0, 
+      "path": "/mnt/hgfs/stackexchange_2024q1/cstheory.stackexchange.com.7z", 
+      "sha256": "00e7f2ae892d71a3153aad109dc7bd37b936f744ffec6397980a389e2a9fbf2d"
+    }, 
+    "diy.stackexchange.com": {
+      "bytes": 227459493, 
+      "device": 18, 
+      "mtime": 1712877455.0, 
+      "path": "/mnt/hgfs/stackexchange_2024q1/diy.stackexchange.com.7z", 
+      "sha256": "f795b4dbe32aabc97802bd3846484fa01d580b23b98c8ab88162bf3e90107743"
+    }, 
+    "elementaryos.stackexchange.com": {
+      "bytes": 15343127, 
+      "device": 18, 
+      "mtime": 1712877524.0, 
+      "path": "/mnt/hgfs/stackexchange_2024q1/elementaryos.stackexchange.com.7z", 
+      "sha256": "767db15cf31df690158bcb8292715bac8a7219cbfcc4af9207f5598d6d4912ff"
+    }, 
+    "fitness.stackexchange.com": {
+      "bytes": 34959036, 
+      "device": 18, 
+      "mtime": 1712877611.0, 
+      "path": "/mnt/hgfs/stackexchange_2024q1/fitness.stackexchange.com.7z", 
+      "sha256": "5fe08b64b0fbdc917aa66217af5d162270a59159eccd2fff8bc287674d4f52a7"
+    }, 
+    "gaming.stackexchange.com": {
+      "bytes": 241256276, 
+      "device": 18, 
+      "mtime": 1712877645.0, 
+      "path": "/mnt/hgfs/stackexchange_2024q1/gaming.stackexchange.com.7z", 
+      "sha256": "e51f9f3d7c171e6d595e51969363e5655413eedb5fa3ee36cfebf9395a24ddf9"
+    }, 
+    "gardening.stackexchange.com": {
+      "bytes": 43596356, 
+      "device": 18, 
+      "mtime": 1712877650.0, 
+      "path": "/mnt/hgfs/stackexchange_2024q1/gardening.stackexchange.com.7z", 
+      "sha256": "f739cc994a19445f6c2b54277e762980f28c82f7b1c2d1a12028f1fca3387d63"
+    }, 
+    "interpersonal.stackexchange.com": {
+      "bytes": 36147734, 
+      "device": 18, 
+      "mtime": 1712877750.0, 
+      "path": "/mnt/hgfs/stackexchange_2024q1/interpersonal.stackexchange.com.7z", 
+      "sha256": "6979dc44c79cc2b0028b3088de977151ef32e865acd26c78532d8810ffa57dc9"
+    }, 
+    "italian.stackexchange.com": {
+      "bytes": 11102757, 
+      "device": 18, 
+      "mtime": 1712877776.0, 
+      "path": "/mnt/hgfs/stackexchange_2024q1/italian.stackexchange.com.7z", 
+      "sha256": "59cd58d133d9f8d890bf97279b1ec8bd0586abd492925c0d2d40b978e66ede5b"
+    }, 
+    "japanese.stackexchange.com": {
+      "bytes": 71906152, 
+      "device": 18, 
+      "mtime": 1712877786.0, 
+      "path": "/mnt/hgfs/stackexchange_2024q1/japanese.stackexchange.com.7z", 
+      "sha256": "79b8106f91b07dfdbfdbbc1c548c1ba78a4727a835db884bb1a76a76a5a29ce2"
+    }, 
+    "mechanics.stackexchange.com": {
+      "bytes": 65574895, 
+      "device": 18, 
+      "mtime": 1712877963.0, 
+      "path": "/mnt/hgfs/stackexchange_2024q1/mechanics.stackexchange.com.7z", 
+      "sha256": "d5082b227fe67845d6050f043a96492456b434baac6caaad09bc6ca3956145eb"
+    }, 
+    "outdoors.stackexchange.com": {
+      "bytes": 31445654, 
+      "device": 18, 
+      "mtime": 1712878075.0, 
+      "path": "/mnt/hgfs/stackexchange_2024q1/outdoors.stackexchange.com.7z", 
+      "sha256": "f45a642dcedcfc9642002aaf297426121aa2a0fa62799592ca2819d265f01a05"
+    }, 
+    "parenting.stackexchange.com": {
+      "bytes": 45517811, 
+      "device": 18, 
+      "mtime": 1712878081.0, 
+      "path": "/mnt/hgfs/stackexchange_2024q1/parenting.stackexchange.com.7z", 
+      "sha256": "70a624fcb885e4aff13a18613163e34c0a07e61bc761381053f89c12fc13212f"
+    }, 
+    "pets.stackexchange.com": {
+      "bytes": 27410072, 
+      "device": 18, 
+      "mtime": 1712878091.0, 
+      "path": "/mnt/hgfs/stackexchange_2024q1/pets.stackexchange.com.7z", 
+      "sha256": "5fb7c41000f0c629a15b9cd940c16bf3c63ec45443c574abe06b2d3502ac38df"
+    }, 
+    "physics.stackexchange.com": {
+      "bytes": 729272818, 
+      "device": 18, 
+      "mtime": 1712878126.0, 
+      "path": "/mnt/hgfs/stackexchange_2024q1/physics.stackexchange.com.7z", 
+      "sha256": "62cd9b4c8567bb5b5f8e1796afa50d0838c3a5936a2c97c459fcec097133f6aa"
+    }, 
+    "pt.stackoverflow.com": {
+      "bytes": 456535036, 
+      "device": 18, 
+      "mtime": 1712878162.0, 
+      "path": "/mnt/hgfs/stackexchange_2024q1/pt.stackoverflow.com.7z", 
+      "sha256": "0ff665a5649dd850726a73075229c7937198ac6fa867494c0937d6148889843e"
+    }, 
+    "scifi.stackexchange.com": {
+      "bytes": 338096971, 
+      "device": 18, 
+      "mtime": 1712878276.0, 
+      "path": "/mnt/hgfs/stackexchange_2024q1/scifi.stackexchange.com.7z", 
+      "sha256": "1b145173904af28727652fb55d1157e6c7e6e8eada94635548b45c9a4ec5ff8d"
+    }, 
+    "security.stackexchange.com": {
+      "bytes": 260037012, 
+      "device": 18, 
+      "mtime": 1712878284.0, 
+      "path": "/mnt/hgfs/stackexchange_2024q1/security.stackexchange.com.7z", 
+      "sha256": "cbd0cd8eeb565913c37328af7c0a729e77f48d283d9f917761ad7e76c84c3b62"
+    }, 
+    "unix.stackexchange.com": {
+      "bytes": 705946631, 
+      "device": 18, 
+      "mtime": 1712879183.0, 
+      "path": "/mnt/hgfs/stackexchange_2024q1/unix.stackexchange.com.7z", 
+      "sha256": "d7ebb7881f2a843e96c1608ac6ca082ece415f4bfdfa709a57932820d6d3317f"
+    }, 
+    "ux.stackexchange.com": {
+      "bytes": 127002751, 
+      "device": 18, 
+      "mtime": 1712879192.0, 
+      "path": "/mnt/hgfs/stackexchange_2024q1/ux.stackexchange.com.7z", 
+      "sha256": "ca17818659a54bbfab5d02916cbde6fa7068f20e9073b17aa42246ff74b4209f"
+    }, 
+    "woodworking.stackexchange.com": {
+      "bytes": 15364781, 
+      "device": 18, 
+      "mtime": 1712879237.0, 
+      "path": "/mnt/hgfs/stackexchange_2024q1/woodworking.stackexchange.com.7z", 
+      "sha256": "14a655feae269acb38e3dbf19054a33e6eb5818374874c2886a50d53b104f7e6"
+    }, 
+    "workplace.stackexchange.com": {
+      "bytes": 201016499, 
+      "device": 18, 
+      "mtime": 1712879260.0, 
+      "path": "/mnt/hgfs/stackexchange_2024q1/workplace.stackexchange.com.7z", 
+      "sha256": "e18b35727a8ef63b9775a5159d6043eb0b8193f20e69fad4514451cf0b4fec00"
+    }
+  }
+}

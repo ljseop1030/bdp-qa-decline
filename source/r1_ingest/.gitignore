@@ -1,0 +1,13 @@
+# Runtime files belong outside this source snapshot.
+*.parquet
+*.7z
+*.zip
+*.tar.gz
+*.xml
+*.tsv
+*.log
+*.pyc
+__pycache__/
+HOST_BATCH_STATE.json
+HOST_BATCH_STATE.json.*
+runtime/

@@ -1,0 +1,105 @@
+{
+  "audit_package": {
+    "bytes": 2029217,
+    "name": "R1_FINAL_MATERIALS_20261130.zip",
+    "sha256": "f7904e9bb62bfeac71e7c82365ba1e62dc3826c390452a1fdbb3476373c427ce"
+  },
+  "data_archive": {
+    "bytes": 107600237,
+    "name": "delivery.tar.gz",
+    "sha256": "ee5c1605fc5c6a0a953a3fcd17e80cbd05bd90bb85f4e4ae32792d43f2e7f43c"
+  },
+  "files": [
+    {
+      "bytes": 22844,
+      "path": "archive/COVERAGE.json",
+      "sha256": "7b9227a67d7de44b1a087a468bb32e3c26277c829373f27a6a7cf3217b0e1911",
+      "source_archive": "delivery.tar.gz",
+      "source_kind": "exact_archive_member",
+      "source_member": "delivery/COVERAGE.json"
+    },
+    {
+      "bytes": 1089,
+      "path": "archive/EXPORT_RECEIPT.json",
+      "sha256": "6f07f299b16c70652eeca92e0b2bb3da0196560578c0e34ec0aeb12f2bb0a42e",
+      "source_archive": "delivery.tar.gz",
+      "source_kind": "exact_archive_member",
+      "source_member": "delivery/EXPORT_RECEIPT.json"
+    },
+    {
+      "bytes": 178477,
+      "path": "archive/DELIVERY_SHA256SUMS.txt",
+      "sha256": "58b80b5470dcd815291feb414d547be3786c19bff14bd7627dbbe8883e7ed928",
+      "source_archive": "delivery.tar.gz",
+      "source_kind": "exact_archive_member",
+      "source_member": "delivery/SHA256SUMS.txt"
+    },
+    {
+      "bytes": 7871,
+      "path": "audit/audit_result.json",
+      "sha256": "86233422cf5ec0b942687bb7363ab81ac7d246d17f9a79cd6153905fe4115908",
+      "source_kind": "existing_read_only_audit",
+      "source_member": "R1_FINAL_MATERIALS_20261130/evidence/audit_result.json",
+      "source_package": "R1_FINAL_MATERIALS_20261130.zip"
+    },
+    {
+      "bytes": 607,
+      "path": "audit/integrity_result.json",
+      "sha256": "7b91854b5f2363d9d8a4f3c310491623f9dd78aaa9973dadbd0ddba1018c5d99",
+      "source_kind": "existing_read_only_audit",
+      "source_member": "R1_FINAL_MATERIALS_20261130/evidence/integrity_result.json",
+      "source_package": "R1_FINAL_MATERIALS_20261130.zip"
+    },
+    {
+      "bytes": 41406,
+      "path": "audit/per_site_summary.json",
+      "sha256": "2294defa9cdd530489919b07f37d297e39eadf8974f7dfb043b86d14d635317b",
+      "source_kind": "existing_read_only_audit",
+      "source_member": "R1_FINAL_MATERIALS_20261130/evidence/per_site_summary.json",
+      "source_package": "R1_FINAL_MATERIALS_20261130.zip"
+    },
+    {
+      "bytes": 2150,
+      "path": "audit/per_table_summary.json",
+      "sha256": "49dfc7303ff13a949f6ef26410aeff1c4adf51141f031521298d9845fb5b43eb",
+      "source_kind": "existing_read_only_audit",
+      "source_member": "R1_FINAL_MATERIALS_20261130/evidence/per_table_summary.json",
+      "source_package": "R1_FINAL_MATERIALS_20261130.zip"
+    },
+    {
+      "bytes": 181231,
+      "path": "audit/per_unit_summary.json",
+      "sha256": "a96cbdaf405e66c4d110377cc8847a35c0fdcc39b47329703513535b25982a76",
+      "source_kind": "existing_read_only_audit",
+      "source_member": "R1_FINAL_MATERIALS_20261130/evidence/per_unit_summary.json",
+      "source_package": "R1_FINAL_MATERIALS_20261130.zip"
+    },
+    {
+      "bytes": 297570,
+      "path": "audit/monthly_coverage_evidence.json",
+      "sha256": "325b5b8a8284f934e7c8fd980e9b210ff77db4340626ff0a0acd276ad4cf6c17",
+      "source_kind": "existing_read_only_audit",
+      "source_member": "R1_FINAL_MATERIALS_20261130/evidence/monthly_coverage_evidence.json",
+      "source_package": "R1_FINAL_MATERIALS_20261130.zip"
+    },
+    {
+      "bytes": 315045,
+      "path": "audit/archive_file_inventory.json",
+      "sha256": "fef9d5024142f4946a78950027066ac372ab4293b2b6ed49442fcc37630c8ec5",
+      "source_kind": "existing_read_only_audit",
+      "source_member": "R1_FINAL_MATERIALS_20261130/evidence/archive_file_inventory.json",
+      "source_package": "R1_FINAL_MATERIALS_20261130.zip"
+    },
+    {
+      "bytes": 784,
+      "path": "BATCH_TIMING_FROM_USER_OUTPUT.json",
+      "sha256": "0fcfe3279ff998112ed2a85757ce903e54e14671e92cb9ded3b7239fd7ff8a72",
+      "source_kind": "user_pasted_VM_output_transcription_not_direct_VM_file",
+      "source_member": "R1_FINAL_MATERIALS_20261130/evidence/BATCH_TIMING_FROM_USER_OUTPUT.json",
+      "source_package": "R1_FINAL_MATERIALS_20261130.zip"
+    }
+  ],
+  "format": "r1-git-evidence-provenance-v1",
+  "prepared_date": "2026-12-02",
+  "scope": "Byte-preserved metadata copies; no XML, TSV, or analytical Parquet row processing during repository packaging."
+}
