@@ -1,0 +1,23 @@
+{
+  "checksum_scope": "SHA256SUMS.txt lists every package file except itself", 
+  "compatibility_status_parser_version": "v0.4-rc1", 
+  "coverage_sha256": "7b9227a67d7de44b1a087a468bb32e3c26277c829373f27a6a7cf3217b0e1911", 
+  "created_at_utc": "2026-11-30T00:39:34Z", 
+  "current_hdfs_validation_seconds": 26.49, 
+  "engine_sha256": "0db0ab68cb6784393e4831a984ce3a2c79b41fa0308a7ceb78a630311beadb97", 
+  "expected_sha256": "7cbe5024c23bf313223c3b580b8c8137d8a4b7311e0b810cad9d1e7b5a5b98ec", 
+  "format": "r1-clean-selected24-export-v1", 
+  "hdfs_filesystem_uri": "hdfs://localhost:8020", 
+  "parquet_bytes": 169338255, 
+  "r2_registration": "NOT_RUN", 
+  "result": "PASS", 
+  "scope": "CURRENT_HDFS_LAYOUT_METADATA_FOOTER_BLOCK_CHECKSUM_AND_LOCAL_FILE_SHA256;PRIOR_EXACT_TSV_TO_PARQUET_ROW_VERIFICATION_FROM_SAVED_WRITER_RECEIPTS;NO_NEW_XML_OR_TSV_CONTENT_READ", 
+  "selected_sites_sha256": "01b2deda003de7b4e4fa61f46349c73a1335b770cd1f47aac4a731f081297f24", 
+  "source_data_changed": false, 
+  "totals": {
+    "parts": 959, 
+    "rows": 24897500, 
+    "sites": 24, 
+    "units": 72
+  }
+}

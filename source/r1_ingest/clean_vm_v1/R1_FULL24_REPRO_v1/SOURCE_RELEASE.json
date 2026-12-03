@@ -1,0 +1,46 @@
+{
+  "created_at_utc": "2026-11-30T11:52:55Z",
+  "engine_sha256": "0db0ab68cb6784393e4831a984ce3a2c79b41fa0308a7ceb78a630311beadb97",
+  "format": "r1-full24-reproduction-release-v1",
+  "fresh_full24_manual_rehearsal": "NOT_RUN",
+  "host_preparer_revision": "R1_HOST_STATE_FIX_v1",
+  "host_preparer_sha256": "2073f622fe15bf37f8860089794e93fe6bc9cad2fbaf8e597b8eb15617a3ed3b",
+  "local_source_preflight": {
+    "base_kit": "/workspace/scratch/4302c720aa80/final_work/reproduction/local_payload_check/R1_XML_BATCH_v1",
+    "batch_code_sha256": "7d1571cd572fb61abad6ac9a8c27de38bbe871e6bcc71e1bcc28d10793345ca0",
+    "engine_code_sha256": "0db0ab68cb6784393e4831a984ce3a2c79b41fa0308a7ceb78a630311beadb97",
+    "existing_runs_modified": false,
+    "finished_at_utc": "2026-11-30T11:54:46Z",
+    "format": "r1-full24-preflight-v1",
+    "full24_plan": {
+      "expected_rows": 24897500,
+      "prior_run_dependencies": 0,
+      "sites": 24,
+      "units": 72
+    },
+    "full_data_run": "NOT_RUN",
+    "hdfs_data_modified": false,
+    "inherited_batch_export_tests": "PASS",
+    "pinned_files_checked": 33,
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "release": "R1_FULL24_REPRO_v1",
+    "result": "PASS",
+    "scope": "LOCAL_SOURCE_CHECK_ONLY",
+    "started_at_utc": "2026-11-30T11:54:45Z"
+  },
+  "native_powershell_available_for_preparation": false,
+  "observed_archive_sha256": "ee5c1605fc5c6a0a953a3fcd17e80cbd05bd90bb85f4e4ae32792d43f2e7f43c",
+  "observed_data_run": "2 prior pilot sites plus remaining22, 72 units complete",
+  "original_payload_revision": "R1_XML_BATCH_v1",
+  "release": "R1_FULL24_REPRO_v1",
+  "scope": {
+    "expected_parquet_parts": 959,
+    "expected_rows": 24897500,
+    "prior_runs_required": [],
+    "sites": 24,
+    "units": 72
+  },
+  "source_document_review": "Independent agent reviewed wrappers, source boundary, current/fresh manual branches and acquisition limitations; no blocking issue reported.",
+  "wrapper_vm_execution": "NOT_RUN",
+  "wrapper_windows_execution": "NOT_RUN"
+}

@@ -1,0 +1,4 @@
+* text eol=lf
+selected_sites.json -text -whitespace
+SOURCE_ARCHIVES.json -text -whitespace
+source_manifest.original.json -text -whitespace

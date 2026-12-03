@@ -1,0 +1,26 @@
+{
+  "scope": "LOCAL_SOURCE_AND_PACKAGE_ONLY; NO_WINDOWS_OR_COURSE_VM_EXECUTION",
+  "zip_path": "source/r1_ingest/packages/R1_FULL24_REPRO_v1.zip",
+  "zip_sha256": "9237ce9f42115e011aa5a8e006705ce21ac22a6d897638ebae3a3736e9ba4216",
+  "zip_bytes": 254460,
+  "outer_members": 18,
+  "release_manifest_checks": 17,
+  "original_files_checked": 31,
+  "hostfix_files_checked": 2,
+  "bash_syntax_checked": [
+    "R1_XML_BATCH_v1/STATUS_FULL24.sh",
+    "R1_XML_BATCH_v1/START_REMAINING.sh",
+    "R1_XML_BATCH_v1/STATUS_REMAINING.sh",
+    "R1_XML_BATCH_v1/START_FULL24.sh",
+    "R1_FULL24_REPRO_v1/STATUS_FULL24.sh",
+    "R1_FULL24_REPRO_v1/START_FULL24.sh",
+    "R1_FULL24_REPRO_v1/CHECK_FULL24.sh"
+  ],
+  "python_runtime": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "raw_data_included": false,
+  "new_full24_runtime": "NOT_RUN",
+  "result": "PASS",
+  "checked_at": "2026-12-03",
+  "batch_fixture_tests_passed": 23,
+  "exporter_fixture_tests_passed": 24
+}

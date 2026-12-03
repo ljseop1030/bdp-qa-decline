@@ -1,0 +1,203 @@
+{
+  "archive_item": "stackexchange_20240402_bis",
+  "archive_item_details": "https://archive.org/details/stackexchange_20240402_bis",
+  "current_online_availability": "NOT_VERIFIED; item and metadata endpoints inaccessible during documentation lookup",
+  "dump_date": "2024-04-02",
+  "files": [
+    {
+      "bytes": 25745967,
+      "file": "civicrm.stackexchange.com.7z",
+      "group": "A",
+      "historical_download_url": "https://archive.org/download/stackexchange_20240402_bis/civicrm.stackexchange.com.7z",
+      "sha256": "943c8871dcb6b5c4218368fbff18ad6d058f71b038806e96de1508354fff8873",
+      "site": "civicrm.stackexchange.com"
+    },
+    {
+      "bytes": 508596604,
+      "file": "codereview.stackexchange.com.7z",
+      "group": "A",
+      "historical_download_url": "https://archive.org/download/stackexchange_20240402_bis/codereview.stackexchange.com.7z",
+      "sha256": "8cbb9f7048d9622353541f83c6160a32472622af313e31dbf99f327457d81806",
+      "site": "codereview.stackexchange.com"
+    },
+    {
+      "bytes": 8667456,
+      "file": "crafts.stackexchange.com.7z",
+      "group": "B",
+      "historical_download_url": "https://archive.org/download/stackexchange_20240402_bis/crafts.stackexchange.com.7z",
+      "sha256": "556905e9020bc344be21c0a78b91d65d34a19a7875db3d8a8cba66c92d271aa2",
+      "site": "crafts.stackexchange.com"
+    },
+    {
+      "bytes": 44836938,
+      "file": "cstheory.stackexchange.com.7z",
+      "group": "A",
+      "historical_download_url": "https://archive.org/download/stackexchange_20240402_bis/cstheory.stackexchange.com.7z",
+      "sha256": "00e7f2ae892d71a3153aad109dc7bd37b936f744ffec6397980a389e2a9fbf2d",
+      "site": "cstheory.stackexchange.com"
+    },
+    {
+      "bytes": 227459493,
+      "file": "diy.stackexchange.com.7z",
+      "group": "B",
+      "historical_download_url": "https://archive.org/download/stackexchange_20240402_bis/diy.stackexchange.com.7z",
+      "sha256": "f795b4dbe32aabc97802bd3846484fa01d580b23b98c8ab88162bf3e90107743",
+      "site": "diy.stackexchange.com"
+    },
+    {
+      "bytes": 15343127,
+      "file": "elementaryos.stackexchange.com.7z",
+      "group": "A",
+      "historical_download_url": "https://archive.org/download/stackexchange_20240402_bis/elementaryos.stackexchange.com.7z",
+      "sha256": "767db15cf31df690158bcb8292715bac8a7219cbfcc4af9207f5598d6d4912ff",
+      "site": "elementaryos.stackexchange.com"
+    },
+    {
+      "bytes": 34959036,
+      "file": "fitness.stackexchange.com.7z",
+      "group": "B",
+      "historical_download_url": "https://archive.org/download/stackexchange_20240402_bis/fitness.stackexchange.com.7z",
+      "sha256": "5fe08b64b0fbdc917aa66217af5d162270a59159eccd2fff8bc287674d4f52a7",
+      "site": "fitness.stackexchange.com"
+    },
+    {
+      "bytes": 241256276,
+      "file": "gaming.stackexchange.com.7z",
+      "group": "A",
+      "historical_download_url": "https://archive.org/download/stackexchange_20240402_bis/gaming.stackexchange.com.7z",
+      "sha256": "e51f9f3d7c171e6d595e51969363e5655413eedb5fa3ee36cfebf9395a24ddf9",
+      "site": "gaming.stackexchange.com"
+    },
+    {
+      "bytes": 43596356,
+      "file": "gardening.stackexchange.com.7z",
+      "group": "B",
+      "historical_download_url": "https://archive.org/download/stackexchange_20240402_bis/gardening.stackexchange.com.7z",
+      "sha256": "f739cc994a19445f6c2b54277e762980f28c82f7b1c2d1a12028f1fca3387d63",
+      "site": "gardening.stackexchange.com"
+    },
+    {
+      "bytes": 36147734,
+      "file": "interpersonal.stackexchange.com.7z",
+      "group": "B",
+      "historical_download_url": "https://archive.org/download/stackexchange_20240402_bis/interpersonal.stackexchange.com.7z",
+      "sha256": "6979dc44c79cc2b0028b3088de977151ef32e865acd26c78532d8810ffa57dc9",
+      "site": "interpersonal.stackexchange.com"
+    },
+    {
+      "bytes": 11102757,
+      "file": "italian.stackexchange.com.7z",
+      "group": "A",
+      "historical_download_url": "https://archive.org/download/stackexchange_20240402_bis/italian.stackexchange.com.7z",
+      "sha256": "59cd58d133d9f8d890bf97279b1ec8bd0586abd492925c0d2d40b978e66ede5b",
+      "site": "italian.stackexchange.com"
+    },
+    {
+      "bytes": 71906152,
+      "file": "japanese.stackexchange.com.7z",
+      "group": "A",
+      "historical_download_url": "https://archive.org/download/stackexchange_20240402_bis/japanese.stackexchange.com.7z",
+      "sha256": "79b8106f91b07dfdbfdbbc1c548c1ba78a4727a835db884bb1a76a76a5a29ce2",
+      "site": "japanese.stackexchange.com"
+    },
+    {
+      "bytes": 65574895,
+      "file": "mechanics.stackexchange.com.7z",
+      "group": "B",
+      "historical_download_url": "https://archive.org/download/stackexchange_20240402_bis/mechanics.stackexchange.com.7z",
+      "sha256": "d5082b227fe67845d6050f043a96492456b434baac6caaad09bc6ca3956145eb",
+      "site": "mechanics.stackexchange.com"
+    },
+    {
+      "bytes": 31445654,
+      "file": "outdoors.stackexchange.com.7z",
+      "group": "B",
+      "historical_download_url": "https://archive.org/download/stackexchange_20240402_bis/outdoors.stackexchange.com.7z",
+      "sha256": "f45a642dcedcfc9642002aaf297426121aa2a0fa62799592ca2819d265f01a05",
+      "site": "outdoors.stackexchange.com"
+    },
+    {
+      "bytes": 45517811,
+      "file": "parenting.stackexchange.com.7z",
+      "group": "B",
+      "historical_download_url": "https://archive.org/download/stackexchange_20240402_bis/parenting.stackexchange.com.7z",
+      "sha256": "70a624fcb885e4aff13a18613163e34c0a07e61bc761381053f89c12fc13212f",
+      "site": "parenting.stackexchange.com"
+    },
+    {
+      "bytes": 27410072,
+      "file": "pets.stackexchange.com.7z",
+      "group": "B",
+      "historical_download_url": "https://archive.org/download/stackexchange_20240402_bis/pets.stackexchange.com.7z",
+      "sha256": "5fb7c41000f0c629a15b9cd940c16bf3c63ec45443c574abe06b2d3502ac38df",
+      "site": "pets.stackexchange.com"
+    },
+    {
+      "bytes": 729272818,
+      "file": "physics.stackexchange.com.7z",
+      "group": "A",
+      "historical_download_url": "https://archive.org/download/stackexchange_20240402_bis/physics.stackexchange.com.7z",
+      "sha256": "62cd9b4c8567bb5b5f8e1796afa50d0838c3a5936a2c97c459fcec097133f6aa",
+      "site": "physics.stackexchange.com"
+    },
+    {
+      "bytes": 456535036,
+      "file": "pt.stackoverflow.com.7z",
+      "group": "A",
+      "historical_download_url": "https://archive.org/download/stackexchange_20240402_bis/pt.stackoverflow.com.7z",
+      "sha256": "0ff665a5649dd850726a73075229c7937198ac6fa867494c0937d6148889843e",
+      "site": "pt.stackoverflow.com"
+    },
+    {
+      "bytes": 338096971,
+      "file": "scifi.stackexchange.com.7z",
+      "group": "A",
+      "historical_download_url": "https://archive.org/download/stackexchange_20240402_bis/scifi.stackexchange.com.7z",
+      "sha256": "1b145173904af28727652fb55d1157e6c7e6e8eada94635548b45c9a4ec5ff8d",
+      "site": "scifi.stackexchange.com"
+    },
+    {
+      "bytes": 260037012,
+      "file": "security.stackexchange.com.7z",
+      "group": "A",
+      "historical_download_url": "https://archive.org/download/stackexchange_20240402_bis/security.stackexchange.com.7z",
+      "sha256": "cbd0cd8eeb565913c37328af7c0a729e77f48d283d9f917761ad7e76c84c3b62",
+      "site": "security.stackexchange.com"
+    },
+    {
+      "bytes": 705946631,
+      "file": "unix.stackexchange.com.7z",
+      "group": "A",
+      "historical_download_url": "https://archive.org/download/stackexchange_20240402_bis/unix.stackexchange.com.7z",
+      "sha256": "d7ebb7881f2a843e96c1608ac6ca082ece415f4bfdfa709a57932820d6d3317f",
+      "site": "unix.stackexchange.com"
+    },
+    {
+      "bytes": 127002751,
+      "file": "ux.stackexchange.com.7z",
+      "group": "B",
+      "historical_download_url": "https://archive.org/download/stackexchange_20240402_bis/ux.stackexchange.com.7z",
+      "sha256": "ca17818659a54bbfab5d02916cbde6fa7068f20e9073b17aa42246ff74b4209f",
+      "site": "ux.stackexchange.com"
+    },
+    {
+      "bytes": 15364781,
+      "file": "woodworking.stackexchange.com.7z",
+      "group": "B",
+      "historical_download_url": "https://archive.org/download/stackexchange_20240402_bis/woodworking.stackexchange.com.7z",
+      "sha256": "14a655feae269acb38e3dbf19054a33e6eb5818374874c2886a50d53b104f7e6",
+      "site": "woodworking.stackexchange.com"
+    },
+    {
+      "bytes": 201016499,
+      "file": "workplace.stackexchange.com.7z",
+      "group": "B",
+      "historical_download_url": "https://archive.org/download/stackexchange_20240402_bis/workplace.stackexchange.com.7z",
+      "sha256": "e18b35727a8ef63b9775a5159d6043eb0b8193f20e69fad4514451cf0b4fec00",
+      "site": "workplace.stackexchange.com"
+    }
+  ],
+  "format": "r1-full24-acquisition-list-v1",
+  "hash_provenance": "Project-pinned SHA-256 of source archives; not claimed to be a freshly retrieved publisher SHA-256",
+  "total_archive_bytes": 4272838827
+}
